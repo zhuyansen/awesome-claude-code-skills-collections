@@ -29,6 +29,16 @@
   "file": "iart-ai__motion-design-skills.gif",
   "still": "iart-ai__motion-design-skills.jpg"
  },
+ "nathankim0/clean-architecture-skills": {
+  "repo": "nathankim0/clean-architecture-skills",
+  "url": "https://github.com/user-attachments/assets/e0b26116-97c8-4062-b323-ad7239f66006",
+  "alt": "Clean Architecture Skills",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 1448244,
+  "file": "nathankim0__clean-architecture-skills.jpg",
+  "still": "nathankim0__clean-architecture-skills.jpg"
+ },
  "openqa-cn/codexqa": {
   "repo": "openqa-cn/codexqa",
   "url": "https://raw.githubusercontent.com/openqa-cn/codexqa/HEAD/docs/assets/previews/code-analyzer.png",
