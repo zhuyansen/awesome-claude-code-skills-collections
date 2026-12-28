@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "source": "https://agentskillshub.top/best/claude-code-skills/",
  "kinds": [
   {
@@ -31,7 +31,7 @@
   {
    "repo_full_name": "mattpocock/skills",
    "path": null,
-   "stars": 358357,
+   "stars": 359214,
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
    "kind": "general",
    "security_grade": "safe",
@@ -41,7 +41,7 @@
   {
    "repo_full_name": "anthropics/skills",
    "path": null,
-   "stars": 212707,
+   "stars": 213067,
    "description": "Public repository for Agent Skills",
    "kind": "general",
    "security_grade": "safe",
@@ -51,7 +51,7 @@
   {
    "repo_full_name": "addyosmani/agent-skills",
    "path": null,
-   "stars": 126954,
+   "stars": 127147,
    "description": "Production-grade engineering skills for AI coding agents.",
    "kind": "general",
    "security_grade": "safe",
@@ -61,7 +61,7 @@
   {
    "repo_full_name": "K-Dense-AI/scientific-agent-skills",
    "path": null,
-   "stars": 61890,
+   "stars": 62023,
    "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
    "kind": "general",
    "security_grade": "safe",
@@ -71,7 +71,7 @@
   {
    "repo_full_name": "obsidianmd/obsidian-skills",
    "path": null,
-   "stars": 60054,
+   "stars": 60134,
    "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
    "kind": "general",
    "security_grade": "safe",
@@ -81,8 +81,8 @@
   {
    "repo_full_name": "sickn33/agentic-awesome-skills",
    "path": null,
-   "stars": 55339,
-   "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "stars": 55695,
+   "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
@@ -91,7 +91,7 @@
   {
    "repo_full_name": "anthropics/claude-plugins-official",
    "path": null,
-   "stars": 50729,
+   "stars": 50818,
    "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
    "kind": "general",
    "security_grade": "safe",
@@ -101,7 +101,7 @@
   {
    "repo_full_name": "davila7/claude-code-templates",
    "path": null,
-   "stars": 35261,
+   "stars": 35290,
    "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
    "kind": "general",
    "security_grade": "safe",
@@ -111,7 +111,7 @@
   {
    "repo_full_name": "alirezarezvani/claude-skills",
    "path": null,
-   "stars": 31678,
+   "stars": 31709,
    "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
    "kind": "general",
    "security_grade": "safe",
@@ -121,7 +121,7 @@
   {
    "repo_full_name": "VoltAgent/awesome-claude-code-subagents",
    "path": null,
-   "stars": 27546,
+   "stars": 27578,
    "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
    "kind": "general",
    "security_grade": "safe",
@@ -131,7 +131,7 @@
   {
    "repo_full_name": "KKKKhazix/khazix-skills",
    "path": null,
-   "stars": 24810,
+   "stars": 24897,
    "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
    "kind": "general",
    "security_grade": "safe",
@@ -141,7 +141,7 @@
   {
    "repo_full_name": "MengTo/Skills",
    "path": null,
-   "stars": 14294,
+   "stars": 14463,
    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
    "kind": "general",
    "security_grade": "safe",
@@ -151,7 +151,7 @@
   {
    "repo_full_name": "SnailSploit/Claude-Red",
    "path": null,
-   "stars": 13622,
+   "stars": 13684,
    "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
    "kind": "general",
    "security_grade": "safe",
@@ -161,7 +161,7 @@
   {
    "repo_full_name": "Jakeschincariol/replica-skill",
    "path": null,
-   "stars": 13078,
+   "stars": 13156,
    "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
    "kind": "general",
    "security_grade": "safe",
@@ -171,7 +171,7 @@
   {
    "repo_full_name": "Jeffallan/claude-skills",
    "path": null,
-   "stars": 12815,
+   "stars": 12829,
    "description": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
    "kind": "general",
    "security_grade": "safe",
@@ -181,7 +181,7 @@
   {
    "repo_full_name": "slavingia/skills",
    "path": null,
-   "stars": 11378,
+   "stars": 11382,
    "description": "Based on The Minimalist Entrepreneur by Sahil Lavingia",
    "kind": "general",
    "security_grade": "safe",
@@ -191,7 +191,7 @@
   {
    "repo_full_name": "arjun988/blender-skills",
    "path": null,
-   "stars": 9862,
+   "stars": 10074,
    "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
    "kind": "general",
    "security_grade": "safe",
@@ -201,7 +201,7 @@
   {
    "repo_full_name": "trailofbits/skills",
    "path": null,
-   "stars": 9184,
+   "stars": 9201,
    "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows",
    "kind": "general",
    "security_grade": "safe",
@@ -211,7 +211,7 @@
   {
    "repo_full_name": "WorldFlowAI/everything-claude-code",
    "path": null,
-   "stars": 7933,
+   "stars": 7970,
    "description": "Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development",
    "kind": "general",
    "security_grade": "safe",
@@ -221,7 +221,7 @@
   {
    "repo_full_name": "tech-leads-club/agent-skills",
    "path": null,
-   "stars": 7317,
+   "stars": 7322,
    "description": "The secure, validated skill registry for professional AI coding agents. Extend Antigravity, Claude Code, Cursor, Copilot and more with absolute confidence.",
    "kind": "general",
    "security_grade": "safe",
@@ -231,7 +231,7 @@
   {
    "repo_full_name": "NVIDIA/skills",
    "path": null,
-   "stars": 4636,
+   "stars": 4649,
    "description": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
    "kind": "general",
    "security_grade": "safe",
@@ -241,7 +241,7 @@
   {
    "repo_full_name": "wondelai/skills",
    "path": null,
-   "stars": 4216,
+   "stars": 4425,
    "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
    "kind": "general",
    "security_grade": "safe",
@@ -251,7 +251,7 @@
   {
    "repo_full_name": "davepoon/buildwithclaude",
    "path": null,
-   "stars": 3910,
+   "stars": 3911,
    "description": "A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw",
    "kind": "general",
    "security_grade": "safe",
@@ -259,19 +259,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "browserbase/skills",
-   "path": null,
-   "stars": 3772,
-   "description": "Browserbase's official collection of agent skills to access the web.",
-   "kind": "general",
-   "security_grade": "caution",
-   "language": "JavaScript",
-   "license": null
-  },
-  {
    "repo_full_name": "Paramchoudhary/ResumeSkills",
    "path": null,
-   "stars": 3768,
+   "stars": 3777,
    "description": "A collection of AI agent skills focused on resume optimization, job applications, and career development. Built for job seekers, career changers, and professionals who want Claude Code to help with resume writing, ATS optimization, interview prep, and strategic job search.",
    "kind": "general",
    "security_grade": "safe",
@@ -279,9 +269,19 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "browserbase/skills",
+   "path": null,
+   "stars": 3775,
+   "description": "Browserbase's official collection of agent skills to access the web.",
+   "kind": "general",
+   "security_grade": "caution",
+   "language": "JavaScript",
+   "license": null
+  },
+  {
    "repo_full_name": "ciembor/agent-rules-books",
    "path": null,
-   "stars": 3579,
+   "stars": 3584,
    "description": "AGENTS.md rules / skills for AI coding agents: Codex, Cursor & Claude Code. Inspired by Clean Code, Refactoring, DDD, Clean Architecture and DDIA programming books.",
    "kind": "general",
    "security_grade": "safe",
@@ -291,7 +291,7 @@
   {
    "repo_full_name": "addyosmani/web-quality-skills",
    "path": null,
-   "stars": 3375,
+   "stars": 3376,
    "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
    "kind": "general",
    "security_grade": "safe",
@@ -301,7 +301,7 @@
   {
    "repo_full_name": "vibe-motion/skills",
    "path": null,
-   "stars": 3116,
+   "stars": 3148,
    "description": "agent skills for vibe motion",
    "kind": "general",
    "security_grade": "safe",
@@ -331,7 +331,7 @@
   {
    "repo_full_name": "rohitg00/awesome-claude-code-toolkit",
    "path": null,
-   "stars": 2941,
+   "stars": 2945,
    "description": "A toolkit and curated directory for Claude Code: 317 plugins, 136 agents, 42 curated + 156 community skills, 42 commands, 20 hooks, 15 rules, 7 templates, 17 MCP configs, 122 companion apps, and 166 ecosystem tools.",
    "kind": "general",
    "security_grade": "safe",
@@ -341,7 +341,7 @@
   {
    "repo_full_name": "badlogic/pi-skills",
    "path": null,
-   "stars": 2716,
+   "stars": 2717,
    "description": "Skills for pi coding agent (compatible with Claude Code and Codex CLI)",
    "kind": "general",
    "security_grade": "safe",
@@ -351,7 +351,7 @@
   {
    "repo_full_name": "alchaincyf/huashu-skills",
    "path": null,
-   "stars": 2488,
+   "stars": 2492,
    "description": "花叔全部开源 Agent Skills 总目录：16 旗舰 + 14 人物视角 + 22 内置共 52 个 skill，分层分类 + AI Agent 安装协议 + 机器可读 skills.json + 更新检查机制",
    "kind": "general",
    "security_grade": "safe",
@@ -371,7 +371,7 @@
   {
    "repo_full_name": "Leanmcp/gateway-skills",
    "path": null,
-   "stars": 2128,
+   "stars": 2130,
    "description": "See your claude code logs in clear details in your dashboard",
    "kind": "general",
    "security_grade": "safe",
@@ -381,7 +381,7 @@
   {
    "repo_full_name": "xu-xiang/everything-claude-code-zh",
    "path": null,
-   "stars": 2069,
+   "stars": 2071,
    "description": "everything-claude-code 中文翻译项目：完整的 Claude Code 配置集合（agents, skills, hooks, commands, rules, MCPs）。源自 Anthropic 黑客松获胜者的实战配置，助力中文工程师高效理解与使用 Claude Code。",
    "kind": "general",
    "security_grade": "safe",
@@ -391,7 +391,7 @@
   {
    "repo_full_name": "ReScienceLab/opc-skills",
    "path": null,
-   "stars": 1965,
+   "stars": 1966,
    "description": "Agent Skills for Solopreneurs",
    "kind": "general",
    "security_grade": "safe",
@@ -401,7 +401,7 @@
   {
    "repo_full_name": "NeoLabHQ/context-engineering-kit",
    "path": null,
-   "stars": 1914,
+   "stars": 1915,
    "description": "Hand-crafted Claude Code Skills focused on improving agent results quality. Compatible with OpenCode, Cursor, Antigravity, Gemini CLI, and others. Includes CodeRabbit open-source alternative.",
    "kind": "general",
    "security_grade": "safe",
@@ -411,7 +411,7 @@
   {
    "repo_full_name": "tjboudreaux/cc-thinking-skills",
    "path": null,
-   "stars": 1838,
+   "stars": 1842,
    "description": "28 eval-informed mental models and critical-thinking skills for Claude Code, GitHub Copilot, Codex, Cursor, and other Agent Skills-compatible tools",
    "kind": "general",
    "security_grade": "safe",
@@ -421,7 +421,7 @@
   {
    "repo_full_name": "Pluviobyte/rnskill",
    "path": null,
-   "stars": 1819,
+   "stars": 1820,
    "description": "雪踏乌云的 AI Agent Skills 集合",
    "kind": "general",
    "security_grade": "safe",
@@ -441,7 +441,7 @@
   {
    "repo_full_name": "lst97/claude-code-sub-agents",
    "path": null,
-   "stars": 1720,
+   "stars": 1721,
    "description": "Collection of specialized AI subagents for Claude Code for personal use (full-stack development).",
    "kind": "general",
    "security_grade": "safe",
@@ -451,7 +451,7 @@
   {
    "repo_full_name": "feiskyer/claude-code-settings",
    "path": null,
-   "stars": 1705,
+   "stars": 1707,
    "description": "Curated skills, sub-agents, and config templates that supercharge Claude Code — research, image gen, GitHub automation & more.",
    "kind": "general",
    "security_grade": "safe",
@@ -461,7 +461,7 @@
   {
    "repo_full_name": "michaelshimeles/rstack",
    "path": null,
-   "stars": 1661,
+   "stars": 1662,
    "description": "Agent skills and an AGENTS.md workflow template — isolate in worktrees, build to a service layer, prove with evidence, ship with before/after proof and Greptile review loops. For Claude Code, Cursor, and Codex.",
    "kind": "general",
    "security_grade": "safe",
@@ -471,7 +471,7 @@
   {
    "repo_full_name": "huytieu/COG-second-brain",
    "path": null,
-   "stars": 1623,
+   "stars": 1626,
    "description": "Self-evolving second brain with 49 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification lifecycle where the worker never grades its own homework. Plus paired anti-slop design skills for marketing and product UI. Works with Claude Code, Cursor, Kiro, Gemini CLI, Codex.",
    "kind": "general",
    "security_grade": "safe",
@@ -499,6 +499,16 @@
    "license": null
   },
   {
+   "repo_full_name": "borghei/Claude-Skills",
+   "path": null,
+   "stars": 1435,
+   "description": "411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "NOASSERTION"
+  },
+  {
    "repo_full_name": "CloudAI-X/claude-workflow-v2",
    "path": null,
    "stars": 1429,
@@ -509,19 +519,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "borghei/Claude-Skills",
-   "path": null,
-   "stars": 1429,
-   "description": "411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "HTML",
-   "license": "NOASSERTION"
-  },
-  {
    "repo_full_name": "fivetaku/gptaku_plugins",
    "path": null,
-   "stars": 1385,
+   "stars": 1387,
    "description": "A Claude Code plugin marketplace for people who want to become AI Native",
    "kind": "general",
    "security_grade": "safe",
@@ -531,7 +531,7 @@
   {
    "repo_full_name": "BagelHole/DevOps-Security-Agent-Skills",
    "path": null,
-   "stars": 1316,
+   "stars": 1319,
    "description": "Agent-ready DevOps, security, infrastructure, and compliance knowledge base with 80+ skills across Kubernetes, Terraform, AWS/Azure/GCP, AI platform operations, container hardening, SOC2/ISO27001, and incident response—plus ready-to-run scripts, templates, and playbooks for SRE, platform, and security teams.",
    "kind": "general",
    "security_grade": "safe",
@@ -541,7 +541,7 @@
   {
    "repo_full_name": "getsentry/skills",
    "path": null,
-   "stars": 1276,
+   "stars": 1280,
    "description": "Agent Skills used by the Sentry team for development.",
    "kind": "general",
    "security_grade": "safe",
@@ -551,7 +551,7 @@
   {
    "repo_full_name": "fcakyon/claude-codex-settings",
    "path": null,
-   "stars": 1238,
+   "stars": 1239,
    "description": "Battle-tested Claude Code, OpenAI Codex, Cursor configs, plugins, hooks and agents with Kimi, MiniMax and GLM API support.",
    "kind": "general",
    "security_grade": "safe",
@@ -561,7 +561,7 @@
   {
    "repo_full_name": "rampstackco/claude-skills",
    "path": null,
-   "stars": 1226,
+   "stars": 1228,
    "description": "Stack-agnostic Claude Skills covering the full website lifecycle: brand, design, content, SEO, dev, ops, growth, and research. Build, ship, audit, optimize.",
    "kind": "general",
    "security_grade": "safe",
@@ -581,7 +581,7 @@
   {
    "repo_full_name": "jezweb/claude-skills",
    "path": null,
-   "stars": 1163,
+   "stars": 1164,
    "description": "Skills for Claude Code CLI such as full stack dev Cloudflare, React, Tailwind v4, and AI integrations.",
    "kind": "general",
    "security_grade": "safe",
@@ -591,7 +591,7 @@
   {
    "repo_full_name": "openclaw/agent-skills",
    "path": null,
-   "stars": 1142,
+   "stars": 1143,
    "description": "Useful skills for agents and claws.",
    "kind": "general",
    "security_grade": "safe",
@@ -601,7 +601,7 @@
   {
    "repo_full_name": "LeonChaoX/qinyan-academic-skills",
    "path": null,
-   "stars": 1123,
+   "stars": 1125,
    "description": "A curated, multilingual library of 182 installable AI agent skills for end-to-end academic research—spanning literature discovery, scientific writing, grant development, bioinformatics, drug discovery, clinical research, machine learning, and data analysis.",
    "kind": "general",
    "security_grade": "safe",
@@ -611,7 +611,7 @@
   {
    "repo_full_name": "AThevon/genjutsu",
    "path": null,
-   "stars": 1068,
+   "stars": 1076,
    "description": "Design skills for Claude Code and other AI agents: motion, visual identity, whole websites. Web, Jetpack Compose and SwiftUI. Anti-AI-slop.",
    "kind": "general",
    "security_grade": "safe",
@@ -641,7 +641,7 @@
   {
    "repo_full_name": "coreyhaines31/makerskills",
    "path": null,
-   "stars": 1006,
+   "stars": 1011,
    "description": "AI agent skills for the personal operator's craft — decisions, research, second-brain, content rotation, scenario modeling, and meta-skills to author more. Works with Claude Code, Codex, Cursor.",
    "kind": "general",
    "security_grade": "safe",
@@ -651,7 +651,7 @@
   {
    "repo_full_name": "laolaoshiren/claude-code-skills-zh",
    "path": null,
-   "stars": 952,
+   "stars": 954,
    "description": "中文开发者首选 Claude Code / Codex / Cursor / Gemini CLI Skills 精选集：452+ 核验资源（含公众号/小红书/飞书/企微）+ 22 个一键安装原创中文技能",
    "kind": "general",
    "security_grade": "safe",
@@ -671,7 +671,7 @@
   {
    "repo_full_name": "coleam00/second-brain-skills",
    "path": null,
-   "stars": 858,
+   "stars": 857,
    "description": "A collection of Claude Skills to turn Claude Code into a Second Brain",
    "kind": "general",
    "security_grade": "safe",
@@ -691,7 +691,7 @@
   {
    "repo_full_name": "coleam00/skills",
    "path": null,
-   "stars": 839,
+   "stars": 840,
    "description": "The agent skills I actually use to build software with coding agents. The PIV loop, planning, worktrees, and the meta-skills for building your own AI Layer.",
    "kind": "general",
    "security_grade": "safe",
@@ -721,7 +721,7 @@
   {
    "repo_full_name": "kangarooking/kangarooking-skills",
    "path": null,
-   "stars": 800,
+   "stars": 802,
    "description": "My custom AI Agent skills",
    "kind": "general",
    "security_grade": "safe",
@@ -731,7 +731,7 @@
   {
    "repo_full_name": "alirezarezvani/claude-code-tresor",
    "path": null,
-   "stars": 795,
+   "stars": 796,
    "description": "A world-class collection of Claude Code utilities: autonomous skills, expert agents, slash commands, and prompts that supercharge your development workflow",
    "kind": "general",
    "security_grade": "safe",
@@ -741,7 +741,7 @@
   {
    "repo_full_name": "obra/superpowers-skills",
    "path": null,
-   "stars": 771,
+   "stars": 772,
    "description": "Community-editable skills for Claude Code's superpowers plugin",
    "kind": "general",
    "security_grade": "safe",
@@ -751,7 +751,7 @@
   {
    "repo_full_name": "chujianyun/skills",
    "path": null,
-   "stars": 768,
+   "stars": 769,
    "description": "WuMing's Claude Skills",
    "kind": "general",
    "security_grade": "safe",
@@ -781,7 +781,7 @@
   {
    "repo_full_name": "ognjengt/founder-skills",
    "path": null,
-   "stars": 741,
+   "stars": 742,
    "description": "Claude skills for founders",
    "kind": "general",
    "security_grade": "safe",
@@ -831,7 +831,7 @@
   {
    "repo_full_name": "LeastBit/Claude_skills_zh-CN",
    "path": null,
-   "stars": 642,
+   "stars": 645,
    "description": "Anthropics/skills中文学习版本 来自：https://github.com/anthropics/skills",
    "kind": "general",
    "security_grade": "safe",
@@ -841,7 +841,7 @@
   {
    "repo_full_name": "claude-office-skills/skills",
    "path": null,
-   "stars": 629,
+   "stars": 632,
    "description": "A curated collection of practical Claude Skills for real-world office tasks",
    "kind": "general",
    "security_grade": "safe",
@@ -901,7 +901,7 @@
   {
    "repo_full_name": "briiirussell/cybersecurity-skills",
    "path": null,
-   "stars": 586,
+   "stars": 589,
    "description": "Cybersecurity skills for AI coding agents (Claude Code, Cursor, Codex)",
    "kind": "general",
    "security_grade": "safe",
@@ -911,7 +911,7 @@
   {
    "repo_full_name": "hamzafer/claude-code-mods",
    "path": null,
-   "stars": 573,
+   "stars": 575,
    "description": "claude code mods and themes",
    "kind": "general",
    "security_grade": "safe",
@@ -931,7 +931,7 @@
   {
    "repo_full_name": "ArtemXTech/personal-os-skills",
    "path": null,
-   "stars": 555,
+   "stars": 554,
    "description": "Claude Code skills for Obsidian",
    "kind": "general",
    "security_grade": "safe",
@@ -971,7 +971,7 @@
   {
    "repo_full_name": "quodsoler/unreal-engine-skills",
    "path": null,
-   "stars": 541,
+   "stars": 544,
    "description": "Unreal Engine C++ skills for AI coding agents. 27 skills covering gameplay, rendering, networking, animation, and more. Works with Claude Code, Cursor, Windsurf, and any agent supporting the Agent Skills spec.",
    "kind": "general",
    "security_grade": "safe",
@@ -1011,7 +1011,7 @@
   {
    "repo_full_name": "bencium/bencium-marketplace",
    "path": null,
-   "stars": 517,
+   "stars": 518,
    "description": "comprehensive skills based on the Anthropic Skills guide and our design and development philosophy",
    "kind": "general",
    "security_grade": "safe",
@@ -1021,7 +1021,7 @@
   {
    "repo_full_name": "ooiyeefei/ccc",
    "path": null,
-   "stars": 508,
+   "stars": 509,
    "description": "Claude Code Custom Plugins - Custom plugins for Claude Code CLI",
    "kind": "general",
    "security_grade": "safe",
@@ -1031,7 +1031,7 @@
   {
    "repo_full_name": "cosmicstack-labs/mercury-agent-skills",
    "path": null,
-   "stars": 502,
+   "stars": 503,
    "description": "A curated registry of reusable Mercury Agent, Open Claw or Hermes Agent skills designed for real developer workflows, persistent memory, and token-efficient execution.",
    "kind": "general",
    "security_grade": "safe",
@@ -1041,7 +1041,7 @@
   {
    "repo_full_name": "tryproduck/produck-skills",
    "path": null,
-   "stars": 500,
+   "stars": 502,
    "description": "Agent skills to help you build products your users love.",
    "kind": "general",
    "security_grade": "safe",
@@ -1061,7 +1061,7 @@
   {
    "repo_full_name": "kharmanskyi/open-steps",
    "path": null,
-   "stars": 493,
+   "stars": 494,
    "description": "Plain-language agent skills for Claude Code, Codex, Cursor and Gemini CLI: honest session reports, straight verdicts, steps you can follow. MIT.",
    "kind": "general",
    "security_grade": "safe",
@@ -1081,7 +1081,7 @@
   {
    "repo_full_name": "ailabs-393/ai-labs-claude-skills",
    "path": null,
-   "stars": 485,
+   "stars": 484,
    "description": "This package is use to remove the hustle of finding claudeskills and shift them into any of the user project. This project become a bridge between user's usage and claude skills ",
    "kind": "general",
    "security_grade": "safe",
@@ -1091,7 +1091,7 @@
   {
    "repo_full_name": "sanjay3290/ai-skills",
    "path": null,
-   "stars": 472,
+   "stars": 471,
    "description": "24 cross-platform agent skills for Claude Code, Cursor, Codex & Gemini CLI — databases, messaging, research, TTS, DevOps, and Google Workspace",
    "kind": "general",
    "security_grade": "safe",
@@ -1121,7 +1121,7 @@
   {
    "repo_full_name": "databricks/databricks-agent-skills",
    "path": null,
-   "stars": 453,
+   "stars": 455,
    "description": "Databricks AI Tools: skills and plugins for building on Databricks with Claude Code, Cursor, Codex, GitHub Copilot, and other AI coding agents.",
    "kind": "general",
    "security_grade": "safe",
@@ -1141,7 +1141,7 @@
   {
    "repo_full_name": "chenxiachan/xhs-claude-skills",
    "path": null,
-   "stars": 442,
+   "stars": 443,
    "description": "Claude Code slash commands for extracting Xiaohongshu posts into Obsidian notes",
    "kind": "general",
    "security_grade": "safe",
@@ -1181,11 +1181,11 @@
   {
    "repo_full_name": "glebis/claude-skills",
    "path": null,
-   "stars": 427,
+   "stars": 428,
    "description": "Collection of Agent skills for enhanced AI workflows",
    "kind": "general",
    "security_grade": "safe",
-   "language": "Python",
+   "language": "JavaScript",
    "license": "MIT"
   },
   {
@@ -1219,23 +1219,23 @@
    "license": null
   },
   {
-   "repo_full_name": "Neeeophytee/finding-unknowns-skills",
-   "path": null,
-   "stars": 390,
-   "description": "14 installable skills for Claude Code, OpenAI Codex, and Hermes: find unknowns, clarify requirements, manage context, test assumptions, and verify bug fixes with regression evidence.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "w95/awesome-claude-corporate-skills",
    "path": null,
-   "stars": 389,
+   "stars": 392,
    "description": "166 production-ready Claude AI skills organized by corporate role — executive leadership, finance, HR, marketing, sales, legal, operations, engineering, product, data, customer success, procurement & document processing",
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Neeeophytee/finding-unknowns-skills",
+   "path": null,
+   "stars": 391,
+   "description": "14 installable skills for Claude Code, OpenAI Codex, and Hermes: find unknowns, clarify requirements, manage context, test assumptions, and verify bug fixes with regression evidence.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "JavaScript",
    "license": "MIT"
   },
   {
@@ -1261,7 +1261,7 @@
   {
    "repo_full_name": "athola/claude-night-market",
    "path": null,
-   "stars": 364,
+   "stars": 363,
    "description": "23 workflow plugins: TDD enforcement hooks, git/PR workflows, spec-driven development, code review, documentation and AI-slop detection, project lifecycle, fix-from-error, maintenance automation, context optimization, research, and multi-LLM delegation. 199 skills, 134 commands, 57 agents.",
    "kind": "general",
    "security_grade": "safe",
@@ -1309,20 +1309,20 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "modu-ai/cowork-plugins",
+   "repo_full_name": "apify/awesome-skills",
    "path": null,
-   "stars": 323,
-   "description": "비개발자를 위한 한국 실무 AI 코워커 패밀리 — Claude Cowork·ChatGPT Work에서 /project 한 번으로 시작",
+   "stars": 324,
+   "description": "Community collection of Apify agent skills for AI coding assistants",
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
    "license": "Apache-2.0"
   },
   {
-   "repo_full_name": "apify/awesome-skills",
+   "repo_full_name": "modu-ai/cowork-plugins",
    "path": null,
-   "stars": 322,
-   "description": "Community collection of Apify agent skills for AI coding assistants",
+   "stars": 323,
+   "description": "비개발자를 위한 한국 실무 AI 코워커 패밀리 — Claude Cowork·ChatGPT Work에서 /project 한 번으로 시작",
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
@@ -1401,7 +1401,7 @@
   {
    "repo_full_name": "nicepkg/ai-workflow",
    "path": null,
-   "stars": 301,
+   "stars": 302,
    "description": "  🚀 170+ pre-built skills for Claude Code, Cursor, Codex & 14+ AI tools. Stop re-teaching your AI the same things. One command → instant domain expertise. Marketing, SEO,   Trading, Video, PM workflows included.",
    "kind": "general",
    "security_grade": "safe",
@@ -1409,9 +1409,19 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "Gingiris-1031/gingiris-skills",
+   "path": null,
+   "stars": 301,
+   "description": "Evidence-backed AI skills for research, content, SEO/GEO and growth. Bilingual guides, complete worked examples and task-based installation.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "calesthio/generative-media-skills",
    "path": null,
-   "stars": 297,
+   "stars": 300,
    "description": "Research-backed agent skills and tools for premium image, video, audio, voice, and generative media production across AI coding assistants.",
    "kind": "general",
    "security_grade": "safe",
@@ -1431,7 +1441,7 @@
   {
    "repo_full_name": "Eigenwise/eigenwise-toolshed",
    "path": null,
-   "stars": 291,
+   "stars": 290,
    "description": "A Claude Code harness that improves with you, and keeps you the one who decides: a work board, a quartermaster, a codebase map, live rules and a local usage record.",
    "kind": "general",
    "security_grade": "safe",
@@ -1441,7 +1451,7 @@
   {
    "repo_full_name": "YYH211/Claude-meta-skill",
    "path": null,
-   "stars": 288,
+   "stars": 289,
    "description": "A curated collection of reusable skills for Claude Code. Enhance Claude's capabilities with ready-to-use skill modules including comprehensive guides, templates, and best practices for creating your own skills.",
    "kind": "general",
    "security_grade": "safe",
@@ -1451,7 +1461,7 @@
   {
    "repo_full_name": "genkovich/sdd",
    "path": null,
-   "stars": 285,
+   "stars": 289,
    "description": "Spec-Driven Development for Claude Code: 12 atomic Socratic skills + a TDD implement engine (agent-team & dynamic-workflow modes)",
    "kind": "general",
    "security_grade": "safe",
@@ -1461,18 +1471,8 @@
   {
    "repo_full_name": "seb1n/awesome-ai-agent-skills",
    "path": null,
-   "stars": 284,
+   "stars": 287,
    "description": "103 ready-to-use AI agent skills for Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, and other Agent Skills-compatible tools. Complete SKILL.md workflows—not a link directory.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "Gingiris-1031/gingiris-skills",
-   "path": null,
-   "stars": 281,
-   "description": "Evidence-backed AI skills for research, content, SEO/GEO and growth. Bilingual guides, complete worked examples and task-based installation.",
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
@@ -1501,7 +1501,7 @@
   {
    "repo_full_name": "mblode/agent-skills",
    "path": null,
-   "stars": 274,
+   "stars": 277,
    "description": "Nobody ships AI slop on purpose. These skills make sure you don’t.",
    "kind": "general",
    "security_grade": "safe",
@@ -1511,7 +1511,7 @@
   {
    "repo_full_name": "secondsky/claude-skills",
    "path": null,
-   "stars": 262,
+   "stars": 263,
    "description": "Production-ready skills for Claude Code CLI - Cloudflare, React, Tailwind v4, and AI integrations",
    "kind": "general",
    "security_grade": "safe",
@@ -1539,6 +1539,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "BioTender-max/awesome-bio-agent-skills",
+   "path": null,
+   "stars": 255,
+   "description": "A curated collection of AI agent skills for biomedical research, covering genomics, proteomics, single-cell analysis, clinical AI, and protein design.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "NOASSERTION"
+  },
+  {
    "repo_full_name": "serejaris/personal-corp-skills",
    "path": null,
    "stars": 255,
@@ -1547,16 +1557,6 @@
    "security_grade": "safe",
    "language": "HTML",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "BioTender-max/awesome-bio-agent-skills",
-   "path": null,
-   "stars": 253,
-   "description": "A curated collection of AI agent skills for biomedical research, covering genomics, proteomics, single-cell analysis, clinical AI, and protein design.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "NOASSERTION"
   },
   {
    "repo_full_name": "asgard-ai-platform/skills",
@@ -1601,7 +1601,7 @@
   {
    "repo_full_name": "TerminalSkills/skills",
    "path": null,
-   "stars": 247,
+   "stars": 248,
    "description": "Open-source library of AI agent skills — SKILL.md files for Claude Code, Codex, Gemini CLI, Cursor",
    "kind": "general",
    "security_grade": "safe",
@@ -1641,7 +1641,7 @@
   {
    "repo_full_name": "pproenca/dot-skills",
    "path": null,
-   "stars": 238,
+   "stars": 237,
    "description": "A collection of AI agent skills following the Agent Skills open format",
    "kind": "general",
    "security_grade": "safe",
@@ -1649,9 +1649,19 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "scarletkc/agents",
+   "repo_full_name": "trilwu/secskills",
    "path": null,
    "stars": 236,
+   "description": "Transform Claude Code into your personal security engineer",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "scarletkc/agents",
+   "path": null,
+   "stars": 235,
    "description": "Reusable skills for Claude Code, Codex CLI, and other AI coding agents.",
    "kind": "general",
    "security_grade": "safe",
@@ -1659,10 +1669,10 @@
    "license": "Apache-2.0"
   },
   {
-   "repo_full_name": "trilwu/secskills",
+   "repo_full_name": "avenoxai/avenoxskills",
    "path": null,
-   "stars": 234,
-   "description": "Transform Claude Code into your personal security engineer",
+   "stars": 225,
+   "description": "Production agent skills for Claude Code, Cursor, and any SKILL.md harness — Codex fleets, video pipeline, monorepo review bundles, multi-chain explorer.",
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
@@ -1719,14 +1729,14 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "avenoxai/avenoxskills",
+   "repo_full_name": "sandbaseai/sandbase-skills",
    "path": null,
-   "stars": 217,
-   "description": "Production agent skills for Claude Code, Cursor, and any SKILL.md harness — Codex fleets, video pipeline, monorepo review bundles, multi-chain explorer.",
+   "stars": 216,
+   "description": "88 installable open-source Agent Skills for research, social intelligence, marketing, and business workflows—compatible with Codex, Claude Code, Cursor, Gemini CLI, and DeepSeek Harness.",
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
-   "license": "MIT"
+   "license": "Apache-2.0"
   },
   {
    "repo_full_name": "NicholasSpisak/claude-code-subagents",
@@ -1737,16 +1747,6 @@
    "security_grade": "safe",
    "language": null,
    "license": null
-  },
-  {
-   "repo_full_name": "sandbaseai/sandbase-skills",
-   "path": null,
-   "stars": 214,
-   "description": "88 installable open-source Agent Skills for research, social intelligence, marketing, and business workflows—compatible with Codex, Claude Code, Cursor, Gemini CLI, and DeepSeek Harness.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "Apache-2.0"
   },
   {
    "repo_full_name": "SkyworkAI/Skywork-Skills",
@@ -1761,7 +1761,7 @@
   {
    "repo_full_name": "mathbullet/skills",
    "path": null,
-   "stars": 209,
+   "stars": 210,
    "description": "mathbullet Agent Skills",
    "kind": "general",
    "security_grade": "safe",
@@ -1799,6 +1799,16 @@
    "license": null
   },
   {
+   "repo_full_name": "TheCraigHewitt/skills",
+   "path": null,
+   "stars": 198,
+   "description": "AI skills for founders, sales teams, and creators. 47 skills across CEO, Sales, YouTube, and General categories. Works with Claude Code, Cursor, Codex, and any agent that reads markdown.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "ZhanlinCui/Agent-Skills-Hunter",
    "path": null,
    "stars": 198,
@@ -1809,19 +1819,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "TheCraigHewitt/skills",
-   "path": null,
-   "stars": 197,
-   "description": "AI skills for founders, sales teams, and creators. 47 skills across CEO, Sales, YouTube, and General categories. Works with Claude Code, Cursor, Codex, and any agent that reads markdown.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "appautomaton/document-SKILLs",
    "path": null,
-   "stars": 197,
+   "stars": 198,
    "description": "Claude Code and Codex SKILLs for PDF, Excel, Word, and PowerPoint manipulation — extraction, forms, formulas, tracked changes, adapted from Anthropic skills.",
    "kind": "general",
    "security_grade": "safe",
@@ -1831,7 +1831,7 @@
   {
    "repo_full_name": "boostvolt/claude-code-lsps",
    "path": null,
-   "stars": 197,
+   "stars": 196,
    "description": "Language Server Protocol (LSP) plugin suite for Claude Code across 25+ languages (Go, TypeScript, Python, Rust, Nix, Terraform, C/C++ & more).",
    "kind": "general",
    "security_grade": "safe",
@@ -1851,7 +1851,7 @@
   {
    "repo_full_name": "treylom/prompt-engineering-skills",
    "path": null,
-   "stars": 195,
+   "stars": 196,
    "description": "Turn ideas into ready-to-run prompts with /prompt v3.7.0 — per-model strategy skills for Claude (Opus 5.5, Fable 5.2, Sonnet/Haiku 5.5), GPT (6.2 Sol, 6.3 Astra), Gemini 4, and Nano Banana 3, plus the bundled Gongnyang prompt kit v4.",
    "kind": "general",
    "security_grade": "safe",
@@ -1899,6 +1899,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "diegosouzapw/awesome-omni-skills",
+   "path": null,
+   "stars": 192,
+   "description": "Public repository of AI coding skills, curated improved best-practice skills, and runtime surfaces for CLI, API, MCP, and A2A.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "kid-sid/claude-spellbook",
    "path": null,
    "stars": 192,
@@ -1923,16 +1933,6 @@
    "path": null,
    "stars": 191,
    "description": "Public repository for Datadog Agent Skills",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "diegosouzapw/awesome-omni-skills",
-   "path": null,
-   "stars": 190,
-   "description": "Public repository of AI coding skills, curated improved best-practice skills, and runtime surfaces for CLI, API, MCP, and A2A.",
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
@@ -1979,6 +1979,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "sruthir28/enterprise-ai-skills",
+   "path": null,
+   "stars": 179,
+   "description": "Open-source AI skills for enterprise professionals. McKinsey consulting frameworks, PM workflows, and practical tools. Currently for Claude, expanding to other LLMs.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "NVIDIA-AI-IOT/jetson-device-skills",
    "path": null,
    "stars": 178,
@@ -1987,16 +1997,6 @@
    "security_grade": "safe",
    "language": "Shell",
    "license": "NOASSERTION"
-  },
-  {
-   "repo_full_name": "sruthir28/enterprise-ai-skills",
-   "path": null,
-   "stars": 178,
-   "description": "Open-source AI skills for enterprise professionals. McKinsey consulting frameworks, PM workflows, and practical tools. Currently for Claude, expanding to other LLMs.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
   },
   {
    "repo_full_name": "alexknowshtml/claude-skills",
@@ -2041,7 +2041,7 @@
   {
    "repo_full_name": "fabricioctelles/skills",
    "path": null,
-   "stars": 168,
+   "stars": 169,
    "description": "A collection of skills for AI agents (Kiro, Cursor, Windsurf, Claude Code, and others). Each skill is a reusable module that teaches the agent to perform complex tasks with context, structure, and best practices.",
    "kind": "general",
    "security_grade": "safe",
@@ -2071,7 +2071,7 @@
   {
    "repo_full_name": "ash1794/vibe-engineering",
    "path": null,
-   "stars": 163,
+   "stars": 162,
    "description": "33 engineering discipline skills for Claude Code, OpenAI Codex & Gemini CLI + a CLI for CI/CD enforcement. Extracted from real-world multi-agent system development. Born from real pain, not theory.",
    "kind": "general",
    "security_grade": "safe",
@@ -2109,6 +2109,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "agent-skills-hub/agent-skills-hub",
+   "path": null,
+   "stars": 157,
+   "description": "Agent Skills Hub is a global library of AI agent skills that work across OpenClaw, Claude Code, Gemini, Cursor, Antigravity, and more.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "serpro69/claude-toolbox",
    "path": null,
    "stars": 157,
@@ -2117,16 +2127,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "Apache-2.0"
-  },
-  {
-   "repo_full_name": "agent-skills-hub/agent-skills-hub",
-   "path": null,
-   "stars": 156,
-   "description": "Agent Skills Hub is a global library of AI agent skills that work across OpenClaw, Claude Code, Gemini, Cursor, Antigravity, and more.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
   },
   {
    "repo_full_name": "techwolf-ai/ai-first-toolkit",
@@ -2171,7 +2171,7 @@
   {
    "repo_full_name": "tronghieu/agent-skills",
    "path": null,
-   "stars": 145,
+   "stars": 146,
    "description": "Method-driven agent skills for knowledge work: strategy, research, critical thinking, data analysis, docs, slides. Works with Claude Code, Codex, Cursor and any agentskills.io-compatible agent.",
    "kind": "general",
    "security_grade": "safe",
@@ -2209,6 +2209,16 @@
    "license": "NOASSERTION"
   },
   {
+   "repo_full_name": "LearnPrompt/andrej-karpathy-skills",
+   "path": null,
+   "stars": 138,
+   "description": "Karpathy-inspired Agent Skills collection",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Shell",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "AsyrafHussin/agent-skills",
    "path": null,
    "stars": 137,
@@ -2216,16 +2226,6 @@
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "LearnPrompt/andrej-karpathy-skills",
-   "path": null,
-   "stars": 137,
-   "description": "Karpathy-inspired Agent Skills collection",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Shell",
    "license": "MIT"
   },
   {
@@ -2249,6 +2249,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "wdm0006/python-skills",
+   "path": null,
+   "stars": 130,
+   "description": "Practical skills for Claude Code, Codex, Cursor and GitHub Copilot. Build Python libraries, ship apps, review data and design interfaces with Playwright and Riff.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "neurofoo/agent-skills",
    "path": null,
    "stars": 129,
@@ -2256,16 +2266,6 @@
    "kind": "general",
    "security_grade": "safe",
    "language": null,
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "wdm0006/python-skills",
-   "path": null,
-   "stars": 129,
-   "description": "a set of claude skills for python development (and more) based on mcginniscommawill.com writings.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Python",
    "license": "MIT"
   },
   {
@@ -2289,20 +2289,20 @@
    "license": "NOASSERTION"
   },
   {
-   "repo_full_name": "nathankim0/clean-architecture-skills",
+   "repo_full_name": "Houseofmvps/ultraship",
    "path": null,
    "stars": 125,
-   "description": "Clean Architecture and Kent Beck refactoring skills for Claude Code and OpenAI Codex: code review, architecture design, SOLID, and simple design.",
+   "description": "\"ULTRASHIP\" Claude Code plugin — 39 skills, 33 tools, 11 agents for ship-ready workflows: planning, review, pentesting, safety guardrails, canary monitoring, SEO/AI-readiness check, penetration testing, code review, competitive analysis, incident response. 1 dependency. 180 tests. MIT.",
    "kind": "general",
    "security_grade": "safe",
    "language": "JavaScript",
    "license": "MIT"
   },
   {
-   "repo_full_name": "Houseofmvps/ultraship",
+   "repo_full_name": "nathankim0/clean-architecture-skills",
    "path": null,
-   "stars": 124,
-   "description": "\"ULTRASHIP\" Claude Code plugin — 39 skills, 33 tools, 11 agents for ship-ready workflows: planning, review, pentesting, safety guardrails, canary monitoring, SEO/AI-readiness check, penetration testing, code review, competitive analysis, incident response. 1 dependency. 180 tests. MIT.",
+   "stars": 125,
+   "description": "Clean Architecture and Kent Beck refactoring skills for Claude Code and OpenAI Codex: code review, architecture design, SOLID, and simple design.",
    "kind": "general",
    "security_grade": "safe",
    "language": "JavaScript",
@@ -2361,7 +2361,7 @@
   {
    "repo_full_name": "Agents365-ai/365-skills",
    "path": null,
-   "stars": 116,
+   "stars": 117,
    "description": "Agent skills for daily use",
    "kind": "general",
    "security_grade": "safe",
@@ -2429,6 +2429,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "jdevalk/skills",
+   "path": null,
+   "stars": 114,
+   "description": "Agent skills for GitHub repos and profiles, WordPress and EmDash plugins, Astro SEO, and content readability.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "rshah515/claude-code-subagents",
    "path": null,
    "stars": 114,
@@ -2436,16 +2446,6 @@
    "kind": "general",
    "security_grade": "safe",
    "language": "Shell",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "jdevalk/skills",
-   "path": null,
-   "stars": 113,
-   "description": "Agent skills for GitHub repos and profiles, WordPress and EmDash plugins, Astro SEO, and content readability.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Python",
    "license": "MIT"
   },
   {
@@ -2519,16 +2519,6 @@
    "license": null
   },
   {
-   "repo_full_name": "AlterLab-IEU/AlterLab-Academic-Skills",
-   "path": null,
-   "stars": 108,
-   "description": "241 evaluated academic Claude/agent skills across 18 research domains — bioinformatics, cheminformatics, data science, databases, clinical, social science, Turkish academia & more. Every skill ships an executable eval. Citation verifier, research→write→review pipeline, 7 multi-agent workflows. Claude Code plugins; also Cursor, Codex, Gemini CLI.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "walidboulanouar/Ay-Skills",
    "path": null,
    "stars": 108,
@@ -2549,6 +2539,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "AlterLab-IEU/AlterLab-Academic-Skills",
+   "path": null,
+   "stars": 107,
+   "description": "241 evaluated academic Claude/agent skills across 18 research domains — bioinformatics, cheminformatics, data science, databases, clinical, social science, Turkish academia & more. Every skill ships an executable eval. Citation verifier, research→write→review pipeline, 7 multi-agent workflows. Claude Code plugins; also Cursor, Codex, Gemini CLI.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "PaulRBerg/agent-skills",
    "path": null,
    "stars": 107,
@@ -2561,11 +2561,21 @@
   {
    "repo_full_name": "escapeboy/claude-code-kit",
    "path": null,
-   "stars": 106,
+   "stars": 107,
    "description": "Skills, mods, subagents, hooks, slash commands and guides for Claude Code — installable by your agent (see INSTALL.md)",
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "mfwarren/entrepreneur-claude-skills",
+   "path": null,
+   "stars": 104,
+   "description": "Production-ready entrepreneurship skills for Claude Code — marketing, sales, operations, finance, and leadership. 24 skills built by a founder, for founders.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "HTML",
    "license": "MIT"
   },
   {
@@ -2586,16 +2596,6 @@
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "mfwarren/entrepreneur-claude-skills",
-   "path": null,
-   "stars": 103,
-   "description": "Production-ready entrepreneurship skills for Claude Code — marketing, sales, operations, finance, and leadership. 24 skills built by a founder, for founders.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "HTML",
    "license": "MIT"
   },
   {
@@ -2939,6 +2939,16 @@
    "license": null
   },
   {
+   "repo_full_name": "joshuadavidthomas/agent-skills",
+   "path": null,
+   "stars": 74,
+   "description": "A collection of skills for agentic LLM tools",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "mukiwu/muki-ai-plugins",
    "path": null,
    "stars": 74,
@@ -2969,16 +2979,6 @@
    "license": null
   },
   {
-   "repo_full_name": "agentskillexchange/skills",
-   "path": null,
-   "stars": 73,
-   "description": "Curated, trusted open catalog of AI agent skills for OpenClaw, Claude Code, Codex, GitHub Copilot, Gemini, Cursor, MCP, LangChain, and more. Browse, install, and verify reusable agent workflows.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "bighardperson/computer-science-skills-collection",
    "path": null,
    "stars": 73,
@@ -2999,10 +2999,10 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "joshuadavidthomas/agent-skills",
+   "repo_full_name": "agentskillexchange/skills",
    "path": null,
-   "stars": 73,
-   "description": "A collection of skills for agentic LLM tools",
+   "stars": 72,
+   "description": "Curated, trusted open catalog of AI agent skills for OpenClaw, Claude Code, Codex, GitHub Copilot, Gemini, Cursor, MCP, LangChain, and more. Browse, install, and verify reusable agent workflows.",
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
@@ -3169,16 +3169,6 @@
    "license": null
   },
   {
-   "repo_full_name": "ryanthedev/oberskills",
-   "path": null,
-   "stars": 65,
-   "description": "Discipline plugins for Claude Code — prompt engineering, agent dispatch, writing, and search",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": null
-  },
-  {
    "repo_full_name": "metabase/agent-skills",
    "path": null,
    "stars": 64,
@@ -3197,6 +3187,16 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
+  },
+  {
+   "repo_full_name": "ryanthedev/oberskills",
+   "path": null,
+   "stars": 64,
+   "description": "Discipline plugins for Claude Code — prompt engineering, agent dispatch, writing, and search",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": null
   },
   {
    "repo_full_name": "dgriffith/bad-daves-robot-army",
@@ -3561,7 +3561,7 @@
   {
    "repo_full_name": "coreyhaines31/marketingskills",
    "path": null,
-   "stars": 68763,
+   "stars": 69000,
    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3571,7 +3571,7 @@
   {
    "repo_full_name": "Imbad0202/academic-research-skills",
    "path": null,
-   "stars": 61950,
+   "stars": 62031,
    "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
    "kind": "domain",
    "security_grade": "safe",
@@ -3581,7 +3581,7 @@
   {
    "repo_full_name": "Donchitos/Claude-Code-Game-Studios",
    "path": null,
-   "stars": 44683,
+   "stars": 44872,
    "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3591,7 +3591,7 @@
   {
    "repo_full_name": "elementalsouls/Claude-BugHunter",
    "path": null,
-   "stars": 41155,
+   "stars": 41242,
    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3601,7 +3601,7 @@
   {
    "repo_full_name": "mukul975/Anthropic-Cybersecurity-Skills",
    "path": null,
-   "stars": 38249,
+   "stars": 38297,
    "description": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0",
    "kind": "domain",
    "security_grade": "safe",
@@ -3611,7 +3611,7 @@
   {
    "repo_full_name": "wanshuiyin/Auto-claude-code-research-in-sleep",
    "path": null,
-   "stars": 21383,
+   "stars": 21411,
    "description": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3621,7 +3621,7 @@
   {
    "repo_full_name": "gamedev-skills/awesome-gamedev-agent-skills",
    "path": null,
-   "stars": 18535,
+   "stars": 18877,
    "description": "Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3631,7 +3631,7 @@
   {
    "repo_full_name": "jakubkrehel/skills",
    "path": null,
-   "stars": 14648,
+   "stars": 14696,
    "description": "A collection of agent skills that help you build great interfaces.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3641,7 +3641,7 @@
   {
    "repo_full_name": "Jakeschincariol/instagram-agent-skill",
    "path": null,
-   "stars": 14560,
+   "stars": 14692,
    "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3651,7 +3651,7 @@
   {
    "repo_full_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
    "path": null,
-   "stars": 13180,
+   "stars": 13192,
    "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3661,7 +3661,7 @@
   {
    "repo_full_name": "Jakeschincariol/youtube-agent-skill",
    "path": null,
-   "stars": 11932,
+   "stars": 12227,
    "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3671,8 +3671,18 @@
   {
    "repo_full_name": "tradermonty/claude-trading-skills",
    "path": null,
-   "stars": 11305,
+   "stars": 11350,
    "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "ScrapeCreators/social-media-research-skills",
+   "path": null,
+   "stars": 10305,
+   "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
@@ -3681,7 +3691,7 @@
   {
    "repo_full_name": "Ryze-AI-Adgent/marketing-engineering-skills",
    "path": null,
-   "stars": 10236,
+   "stars": 10250,
    "description": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp",
    "kind": "domain",
    "security_grade": "safe",
@@ -3689,19 +3699,9 @@
    "license": null
   },
   {
-   "repo_full_name": "ScrapeCreators/social-media-research-skills",
-   "path": null,
-   "stars": 10222,
-   "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "zenstory-ai/oh-story",
    "path": null,
-   "stars": 9951,
+   "stars": 9998,
    "description": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
    "kind": "domain",
    "security_grade": "safe",
@@ -3711,7 +3711,7 @@
   {
    "repo_full_name": "jnMetaCode/superpowers-zh",
    "path": null,
-   "stars": 8776,
+   "stars": 8778,
    "description": "🦸 AI 编程超能力 · 中文增强版 — superpowers（250k+ ⭐）完整汉化 + 4 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qoder 等 26 款 AI 编程工具真正会干活",
    "kind": "domain",
    "security_grade": "safe",
@@ -3719,9 +3719,19 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "sergebulaev/linkedin-skills",
+   "path": null,
+   "stars": 8669,
+   "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "deanpeters/Product-Manager-Skills",
    "path": null,
-   "stars": 8478,
+   "stars": 8493,
    "description": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3731,7 +3741,7 @@
   {
    "repo_full_name": "eternityspring/shuohao-skills",
    "path": null,
-   "stars": 8062,
+   "stars": 8092,
    "description": "AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & codex.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3739,19 +3749,9 @@
    "license": "Apache-2.0"
   },
   {
-   "repo_full_name": "sergebulaev/linkedin-skills",
-   "path": null,
-   "stars": 7645,
-   "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "Jakeschincariol/founder-skill",
    "path": null,
-   "stars": 7211,
+   "stars": 7262,
    "description": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3761,7 +3761,7 @@
   {
    "repo_full_name": "zLanqing/codex-claude-academic-skills",
    "path": null,
-   "stars": 6945,
+   "stars": 6963,
    "description": "本仓库包含三个面向学术科研人员的Skills，覆盖从文献阅读、论文写作到科学计算的完整研究工作流。office-academic-skill 负责论文阅读报告与学术 PPT/Word 文档生成；research-writing-skill 提供论文写作、润色与审稿回复辅助；scientific-toolkit-skill 整合 MATLAB/Python 科学计算与期刊级图表生成。三个 Skill 专为中文科研用户设计，可在 Claude Code 和 codex 中一键调用。",
    "kind": "domain",
    "security_grade": "safe",
@@ -3771,7 +3771,7 @@
   {
    "repo_full_name": "czlonkowski/n8n-skills",
    "path": null,
-   "stars": 6856,
+   "stars": 6865,
    "description": "n8n skillset for Claude Code to build flawless n8n workflows",
    "kind": "domain",
    "security_grade": "safe",
@@ -3781,7 +3781,7 @@
   {
    "repo_full_name": "zenstory-ai/drama-skills",
    "path": null,
-   "stars": 6331,
+   "stars": 6383,
    "description": "AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion comics",
    "kind": "domain",
    "security_grade": "safe",
@@ -3791,8 +3791,8 @@
   {
    "repo_full_name": "brycewang-stanford/Auto-Empirical-Research-Skills",
    "path": null,
-   "stars": 5704,
-   "description": "🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 78 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：78 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By CoPaper.AI from Stanford REAP, the team behind StatsPAI.",
+   "stars": 5710,
+   "description": "🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 79 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：79 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By Stanford REAP × StatsPAI.",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Stata",
@@ -3801,7 +3801,7 @@
   {
    "repo_full_name": "Jakeschincariol/linkedin-agent-skill",
    "path": null,
-   "stars": 4965,
+   "stars": 5016,
    "description": "Eleven free Claude skills that run a LinkedIn account: posts off 21 hook formulas, comments, replies, profile score, weekly plan, and a humanizer that strips the AI fingerprint and scores the draft before it goes out.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3811,7 +3811,7 @@
   {
    "repo_full_name": "plannotator/effective-html",
    "path": null,
-   "stars": 4494,
+   "stars": 4513,
    "description": "Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3821,7 +3821,7 @@
   {
    "repo_full_name": "nowork-studio/notfair-plugin",
    "path": null,
-   "stars": 4454,
+   "stars": 4458,
    "description": "Open-source SEO, GEO, and marketing skills for AI agents.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3831,7 +3831,7 @@
   {
    "repo_full_name": "majidmanzarpour/threejs-game-skills",
    "path": null,
-   "stars": 4041,
+   "stars": 4077,
    "description": "Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3841,7 +3841,7 @@
   {
    "repo_full_name": "ericosiu/ai-marketing-skills",
    "path": null,
-   "stars": 4021,
+   "stars": 4033,
    "description": "Open-source AI marketing skills — growth experiments, sales pipeline, content ops, outbound, SEO, and finance automation",
    "kind": "domain",
    "security_grade": "safe",
@@ -3851,7 +3851,7 @@
   {
    "repo_full_name": "ljagiello/ctf-skills",
    "path": null,
-   "stars": 3939,
+   "stars": 3944,
    "description": "Agent skills for solving CTF challenges - web exploitation, binary pwn, crypto, reverse engineering, forensics, OSINT, and more",
    "kind": "domain",
    "security_grade": "safe",
@@ -3861,7 +3861,7 @@
   {
    "repo_full_name": "maxrave-dev/kotlin-footguns",
    "path": null,
-   "stars": 3769,
+   "stars": 3807,
    "description": "Battle-tested agent skills mapping the footguns of Kotlin, Compose Multiplatform and the desktop JVM — mined from a production music app, not from documentation.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3871,7 +3871,7 @@
   {
    "repo_full_name": "AlphaGBM/skills",
    "path": null,
-   "stars": 3579,
+   "stars": 3590,
    "description": "Open-source AI agent skills for stock analysis, options research and financial research in Claude Code and Cursor. Explicit data, access and usage limits.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3881,7 +3881,7 @@
   {
    "repo_full_name": "vuejs-ai/skills",
    "path": null,
-   "stars": 3490,
+   "stars": 3491,
    "description": "Agent skills for Vue 3 development",
    "kind": "domain",
    "security_grade": "safe",
@@ -3891,7 +3891,7 @@
   {
    "repo_full_name": "elementalsouls/Claude-OSINT",
    "path": null,
-   "stars": 3343,
+   "stars": 3346,
    "description": "8 Claude skills · 100+ recon capabilities · 80 secret-regex patterns · 80+ dorks · 9 read-only credential validators · 27 attack-path templates · ~10,000 lines of structured tradecraft. Drop-in SKILL.md files that turn Claude into a god-mode external recon operator for authorized red-team and bug-bounty engagements.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3901,7 +3901,7 @@
   {
    "repo_full_name": "AgriciDaniel/claude-blog",
    "path": null,
-   "stars": 3238,
+   "stars": 3251,
    "description": "Free, open source blog writer for Claude Code. Researches current sources, writes answer-first posts for Google and AI answers, has an independent reviewer score each one out of 100 and ships only after five delivery gates. 32 skills, 30 /blog commands, 5 agents. Active development at AI-Marketing-Hub/claude-blog; public releases ship here.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3911,7 +3911,7 @@
   {
    "repo_full_name": "RKiding/Awesome-finance-skills",
    "path": null,
-   "stars": 3171,
+   "stars": 3170,
    "description": "A collection of Awesome Finance Agent Skills for free and easy to start | 一系列开源免费的金融分析Agent Skills",
    "kind": "domain",
    "security_grade": "safe",
@@ -3921,7 +3921,7 @@
   {
    "repo_full_name": "zubair-trabzada/ai-marketing-claude",
    "path": null,
-   "stars": 3075,
+   "stars": 3079,
    "description": "AI Marketing Suite for Claude Code. 15 marketing skills with parallel subagents — audit any website, generate copy, email sequences, ad campaigns, content calendars, competitive intelligence, and client-ready PDF reports.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3931,7 +3931,7 @@
   {
    "repo_full_name": "jherrodthomas/automotive-skills-suite",
    "path": null,
-   "stars": 2891,
+   "stars": 2894,
    "description": "100+ installable Claude skills covering Engineering areas such as, ISO 26262 functional safety, ISO/SAE 21434 cybersecurity, ISO 21448 SOTIF, AIAG-VDA quality (APQP/PPAP/FMEA), Automotive SPICE, and continuous improvement tools — every builder paired with a confirmation reviewer.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3951,7 +3951,7 @@
   {
    "repo_full_name": "Illyism/seo-skills",
    "path": null,
-   "stars": 2711,
+   "stars": 2722,
    "description": "32 free AI SEO skills for Claude Code, Cursor, Codex & Antigravity: technical & on-page SEO, Google Search Console, GEO/AEO, Ahrefs, DataForSEO & backlinks.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3961,7 +3961,7 @@
   {
    "repo_full_name": "0xSteph/pentest-ai-agents",
    "path": null,
-   "stars": 2616,
+   "stars": 2623,
    "description": "Turn Claude Code into your offensive security research assistant. Specialized AI subagents for authorized penetration testing plan engagements, analyze recon, research exploits, build detections, audit STIGs, and write reports.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3971,7 +3971,7 @@
   {
    "repo_full_name": "appeeky/aso-skills",
    "path": null,
-   "stars": 2465,
+   "stars": 2467,
    "description": "AI agent skills for App Store Optimization (ASO) and app marketing. Built for indie developers, app marketers, and growth teams who want Cursor, Claude Code, or any Agent Skills-compatible AI assistant to help with keyword research, metadata optimization, competitor analysis, and app growth.",
    "kind": "domain",
    "security_grade": "safe",
@@ -3981,7 +3981,7 @@
   {
    "repo_full_name": "jtydhr88/screenwriting-skills",
    "path": null,
-   "stars": 2434,
+   "stars": 2439,
    "description": "Professional agent skills for screenwriting, television writing and dramaturgy",
    "kind": "domain",
    "security_grade": "safe",
@@ -3991,7 +3991,7 @@
   {
    "repo_full_name": "P4nda0s/reverse-skills",
    "path": null,
-   "stars": 2429,
+   "stars": 2431,
    "description": "Reverse engineering skills for Claude Code | 逆向工程 Claude Code Skills 插件",
    "kind": "domain",
    "security_grade": "safe",
@@ -4001,7 +4001,7 @@
   {
    "repo_full_name": "aipoch/medical-research-skills",
    "path": null,
-   "stars": 2174,
+   "stars": 2177,
    "description": "Hundreds of agent skills for medical research, including protocol design, data analysis, evidence insights, and academic writing.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4011,7 +4011,7 @@
   {
    "repo_full_name": "SpaceZephyr/creator-buddy",
    "path": null,
-   "stars": 2143,
+   "stars": 2147,
    "description": "Creator Buddy: orchestrated Agent Skills for cross-platform content search, creator analysis, and viral trend research",
    "kind": "domain",
    "security_grade": "safe",
@@ -4021,7 +4021,7 @@
   {
    "repo_full_name": "Barty-Bart/motion-graphics",
    "path": null,
-   "stars": 1973,
+   "stars": 1992,
    "description": "Motion-graphics skills for Claude Code and Codex.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4029,20 +4029,20 @@
    "license": "NOASSERTION"
   },
   {
-   "repo_full_name": "zubair-trabzada/ai-legal-claude",
+   "repo_full_name": "zsyggg/paper-craft-skills",
    "path": null,
-   "stars": 1927,
-   "description": "AI Legal Assistant skill for Claude Code. Contract review, risk analysis, NDA generation, compliance auditing, negotiation strategy, and PDF reports — 14 skills, 5 parallel agents. If you want to learn how to sell this to real businesses, check out the Skool community",
+   "stars": 1929,
+   "description": "Claude Code skills for academic papers: deep analysis, comics, summaries | 论文工艺：深度解读、漫画生成、速览总结",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
    "license": null
   },
   {
-   "repo_full_name": "zsyggg/paper-craft-skills",
+   "repo_full_name": "zubair-trabzada/ai-legal-claude",
    "path": null,
-   "stars": 1925,
-   "description": "Claude Code skills for academic papers: deep analysis, comics, summaries | 论文工艺：深度解读、漫画生成、速览总结",
+   "stars": 1928,
+   "description": "AI Legal Assistant skill for Claude Code. Contract review, risk analysis, NDA generation, compliance auditing, negotiation strategy, and PDF reports — 14 skills, 5 parallel agents. If you want to learn how to sell this to real businesses, check out the Skool community",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
@@ -4051,7 +4051,7 @@
   {
    "repo_full_name": "callstackincubator/agent-skills",
    "path": null,
-   "stars": 1759,
+   "stars": 1760,
    "description": "A collection of agent-optimized React Native skills for AI coding assistants.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4071,7 +4071,7 @@
   {
    "repo_full_name": "zubair-trabzada/ai-sales-team-claude",
    "path": null,
-   "stars": 1675,
+   "stars": 1676,
    "description": "AI-powered sales team for Claude Code. Research prospects, qualify leads (BANT + MEDDIC), find decision makers, generate outreach sequences, prepare for meetings, write proposals, and produce PDF pipeline reports — 14 skills, 5 parallel agents.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4091,8 +4091,8 @@
   {
    "repo_full_name": "brycewang-stanford/Awesome-Journal-Skills",
    "path": null,
-   "stars": 1615,
-   "description": "Journal-specific Claude Code/Codex skill packs for AER, QJE, Nature, Cell, 管理世界, 经济研究 & 200+ more: what each journal expects on topic fit, identification, tables and referee responses. ｜ 覆盖主流期刊的 Claude Code/Codex 期刊技能包：各刊在选题、识别策略、表格规范与审稿回复上的要求。",
+   "stars": 1636,
+   "description": "Submission skills for 740 journals and conferences (AER, QJE, Nature, Cell, NeurIPS, 管理世界, 经济研究), for Claude Code and other AI agents: topic fit, identification, writing, submission, referee responses. ｜ 740 本期刊与会议的投稿 Skill：选题、识别、写作、投稿到回复审稿，输入刊名即可找到安装命令。",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Stata",
@@ -4101,7 +4101,7 @@
   {
    "repo_full_name": "freshtechbro/claudedesignskills",
    "path": null,
-   "stars": 1591,
+   "stars": 1597,
    "description": "A comprehensive collection of Claude Code skills for modern web development, specializing in 3D graphics, animation, and interactive web experiences.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4111,7 +4111,7 @@
   {
    "repo_full_name": "zenstory-ai/novel-to-game",
    "path": null,
-   "stars": 1470,
+   "stars": 1474,
    "description": "小说改游戏 Agent 技能包：通读拆书、玩法与美术策划、代码构建与盲玩验收，支持网页、互动影游与微信/抖音/TapTap 小游戏 ｜ Agent skills for adapting novels into playable games",
    "kind": "domain",
    "security_grade": "safe",
@@ -4121,7 +4121,7 @@
   {
    "repo_full_name": "utkusen/sast-skills",
    "path": null,
-   "stars": 1432,
+   "stars": 1433,
    "description": "Collection of agent skills to find vulnerabilities inside your web/mobile apps.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4131,7 +4131,7 @@
   {
    "repo_full_name": "onvoyage-ai/gtm-engineer-skills",
    "path": null,
-   "stars": 1397,
+   "stars": 1396,
    "description": "Claude Code skill for improving website AEO (AI Engine Optimization) and GEO (Generative Engine Optimization) scores — 16 foundational checks, 6 intelligence dimensions, framework-specific fixes",
    "kind": "domain",
    "security_grade": "safe",
@@ -4141,7 +4141,7 @@
   {
    "repo_full_name": "dpearson2699/swift-ios-skills",
    "path": null,
-   "stars": 1384,
+   "stars": 1389,
    "description": "Agent Skills for iOS 26+, Swift 6.3, SwiftUI, and modern Apple frameworks",
    "kind": "domain",
    "security_grade": "safe",
@@ -4151,7 +4151,7 @@
   {
    "repo_full_name": "ferdinandobons/startup-skill",
    "path": null,
-   "stars": 1382,
+   "stars": 1385,
    "description": "AI agent skills for startup validation, competitive intelligence, and planning",
    "kind": "domain",
    "security_grade": "safe",
@@ -4181,7 +4181,7 @@
   {
    "repo_full_name": "Sushegaad/Claude-Skills-Governance-Risk-and-Compliance",
    "path": null,
-   "stars": 1231,
+   "stars": 1233,
    "description": "Claude Skills for Governance, Risk, & Compliance (GRC): Expert-level compliance guidance for ISO 27001, SOC 2, FedRAMP, GDPR, HIPAA, NIST CSF, PCI DSS, EU AI Act, ISO 42001, ISO 27701, DORA, CSRD, India's DPDPA, CMMC 2.0, NIST AI Risk, SWIFT, CCPA/CPRA, and others. Benchmark 94% (with skills) vs 51% (without skills). Updated Monthly.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4201,7 +4201,7 @@
   {
    "repo_full_name": "Kotlin/kotlin-agent-skills",
    "path": null,
-   "stars": 1196,
+   "stars": 1198,
    "description": "A collection of AI agent skills useful for projects using Kotlin language",
    "kind": "domain",
    "security_grade": "safe",
@@ -4211,12 +4211,22 @@
   {
    "repo_full_name": "GarethManning/education-agent-skills",
    "path": null,
-   "stars": 1188,
+   "stars": 1194,
    "description": "Evidence-based teaching & curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigravity, OpenAI Codex & Hermes.",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
    "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "charlie947/motion-graphics-skills",
+   "path": null,
+   "stars": 1180,
+   "description": "13 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Shell",
+   "license": "MIT"
   },
   {
    "repo_full_name": "itsmostafa/aws-agent-skills",
@@ -4229,29 +4239,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "charlie947/motion-graphics-skills",
-   "path": null,
-   "stars": 1162,
-   "description": "13 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Shell",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "zhnnky329/MathModeling-skills",
-   "path": null,
-   "stars": 1159,
-   "description": "面向数学建模竞赛的 Claude Code / Codex Skills ，支持分阶段建模流程与 Python、MATLAB/北太天元代码分支。",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "cookjohn/cnki-skills",
    "path": null,
-   "stars": 1156,
+   "stars": 1159,
    "description": "CNKI (中国知网) skills for Claude Code — search, browse journals, download PDFs, export to Zotero via Chrome DevTools MCP",
    "kind": "domain",
    "security_grade": "safe",
@@ -4259,19 +4249,19 @@
    "license": null
   },
   {
-   "repo_full_name": "data-goblin/power-bi-agentic-development",
+   "repo_full_name": "zhnnky329/MathModeling-skills",
    "path": null,
-   "stars": 1144,
-   "description": "Power BI AI skills and Power BI agents for Claude Code and GitHub Copilot: a plugin marketplace of Power BI skills, subagents, and hooks for semantic models, DAX, TMDL, reports, and AI dashboards. Includes Microsoft Fabric skills and Fabric agents. Weekly updates.",
+   "stars": 1158,
+   "description": "面向数学建模竞赛的 Claude Code / Codex Skills ，支持分阶段建模流程与 Python、MATLAB/北太天元代码分支。",
    "kind": "domain",
    "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "GPL-3.0"
+   "language": "Python",
+   "license": "MIT"
   },
   {
    "repo_full_name": "borski/travel-hacking-toolkit",
    "path": null,
-   "stars": 1143,
+   "stars": 1149,
    "description": "AI-powered travel hacking and search with cash, points, miles, and award flights. Drop-in skills and MCP servers for Claude, Codex, and OpenCode.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4279,9 +4269,19 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "data-goblin/power-bi-agentic-development",
+   "path": null,
+   "stars": 1146,
+   "description": "Power BI AI skills and Power BI agents for Claude Code and GitHub Copilot: a plugin marketplace of Power BI skills, subagents, and hooks for semantic models, DAX, TMDL, reports, and AI dashboards. Includes Microsoft Fabric skills and Fabric agents. Weekly updates.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "GPL-3.0"
+  },
+  {
    "repo_full_name": "emotixco/claude-skills-founder",
    "path": null,
-   "stars": 1100,
+   "stars": 1104,
    "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
    "kind": "domain",
    "security_grade": "safe",
@@ -4291,7 +4291,7 @@
   {
    "repo_full_name": "jame581/GodotPrompter",
    "path": null,
-   "stars": 1093,
+   "stars": 1104,
    "description": "Agentic skills framework for Godot 4.x. Domain-specific skills for AI coding agents (Claude Code, Copilot, Antigravity, Cursor)",
    "kind": "domain",
    "security_grade": "safe",
@@ -4301,7 +4301,7 @@
   {
    "repo_full_name": "sergebulaev/instagram-skills",
    "path": null,
-   "stars": 1093,
+   "stars": 1103,
    "description": "Instagram marketing skills for Claude Code and Codex: captions, carousels, hooks, hashtag strategy, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Content Crafts.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4311,7 +4311,7 @@
   {
    "repo_full_name": "arnabbagxd/Brand-building-skills",
    "path": null,
-   "stars": 1042,
+   "stars": 1052,
    "description": "Brand building skills for Claude Code and AI agents. strategy, naming, identity, voice, positioning, messaging, auditing, and launch",
    "kind": "domain",
    "security_grade": "safe",
@@ -4321,7 +4321,7 @@
   {
    "repo_full_name": "new-silvermoon/awesome-android-agent-skills",
    "path": null,
-   "stars": 1033,
+   "stars": 1034,
    "description": "A collection of standardized Agent Skills to teach GitHub Copilot, Claude, Gemini and Cursor about modern Android development (Kotlin, Jetpack Compose, etc.).",
    "kind": "domain",
    "security_grade": "safe",
@@ -4331,7 +4331,7 @@
   {
    "repo_full_name": "nexscope-ai/Amazon-Skills",
    "path": null,
-   "stars": 993,
+   "stars": 998,
    "description": "Free AI agent skills for Amazon sellers—  keyword research, competitor analysis, listing audit & more. Works with OpenClaw, Claude Code, Cursor, Windsurf, Codex and any agent that supports the Skills format.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4341,7 +4341,7 @@
   {
    "repo_full_name": "rshankras/claude-code-apple-skills",
    "path": null,
-   "stars": 970,
+   "stars": 972,
    "description": "Claude Code skills for Apple platform development (iOS, macOS, iPadOS) — product validation, code generation, App Store optimization, and more",
    "kind": "domain",
    "security_grade": "safe",
@@ -4361,7 +4361,7 @@
   {
    "repo_full_name": "growthenginenowoslawski/coldoutboundskills",
    "path": null,
-   "stars": 904,
+   "stars": 905,
    "description": "Open-source Claude Code skills for cold email and outbound sales. Grade campaigns, export Prospeo searches, scrape Google Maps — all from Claude Code.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4374,14 +4374,14 @@
    "stars": 903,
    "description": "Some commonly used research experiences and processes are encapsulated into Agent skills.",
    "kind": "domain",
-   "security_grade": "caution",
+   "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
   },
   {
    "repo_full_name": "Nikolay-Shirokov/cc-1c-skills",
    "path": null,
-   "stars": 895,
+   "stars": 898,
    "description": "Набор навыков для AI(ИИ)-агентов (Claude Code, Cursor, Codex и др.), помогающий охватить полный цикл разработки на платформе 1С:Предприятие 8.3. Даёт модели абстракции над XML-форматами и CLI конфигуратора, а также глаза и руки для тестирования через веб-клиент. AI skills for 1C:Enterprise 8.3.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4391,7 +4391,7 @@
   {
    "repo_full_name": "Affitor/affiliate-skills",
    "path": null,
-   "stars": 880,
+   "stars": 882,
    "description": "50 AI agent skills for affiliate marketing. Research trending content, write data-backed posts, generate infographics, build landing pages, deploy — full flywheel with social intelligence. Works with Claude Code, Pi, ChatGPT, Gemini, Cursor, Windsurf, any AI.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4401,7 +4401,7 @@
   {
    "repo_full_name": "zhinkgit/embeddedskills",
    "path": null,
-   "stars": 868,
+   "stars": 870,
    "description": "An open-source collection of embedded development and debugging skills for Claude Code, Copilot, TRAE, and other AI coding assistants that support the Skill protocol. Once installed, the AI assistant can directly operate compilers, debuggers, and communication buses, automating the full workflow from code generation to hardware verification.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4441,7 +4441,7 @@
   {
    "repo_full_name": "MicrosoftDocs/Agent-Skills",
    "path": null,
-   "stars": 846,
+   "stars": 847,
    "description": "Curated Agent Skills for Microsoft & Azure – giving AI coding assistants structured, real-time expertise from Microsoft Learn docs.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4451,7 +4451,7 @@
   {
    "repo_full_name": "aiworkskills/wechat-article-skills",
    "path": null,
-   "stars": 820,
+   "stars": 823,
    "description": "微信公众号 AI 运营助手 | 选题、写稿、审稿、排版、配图、发布全流程 Skill，支持 OpenClaw / Claude Code / Cursor / Codex",
    "kind": "domain",
    "security_grade": "safe",
@@ -4461,7 +4461,7 @@
   {
    "repo_full_name": "bitwize-music-studio/claude-ai-music-skills",
    "path": null,
-   "stars": 808,
+   "stars": 811,
    "description": "Human + AI music production workflow for Suno - skills, templates, and tools",
    "kind": "domain",
    "security_grade": "safe",
@@ -4479,6 +4479,16 @@
    "license": null
   },
   {
+   "repo_full_name": "galleonlabs/hypergrok-trading-desk",
+   "path": null,
+   "stars": 793,
+   "description": "HyperGrok gives an AI agent seven desk roles and 17 skills for Hyperliquid. Research needs no key. Execution requires a wallet and approval by default.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "bioMate-AI/biomate-bioconductor-kb",
    "path": null,
    "stars": 790,
@@ -4489,10 +4499,10 @@
    "license": "NOASSERTION"
   },
   {
-   "repo_full_name": "galleonlabs/hypergrok-trading-desk",
+   "repo_full_name": "Ootto-AI/claude-content-skills",
    "path": null,
-   "stars": 790,
-   "description": "HyperGrok gives an AI agent seven desk roles and 17 skills for Hyperliquid. Research needs no key. Execution requires a wallet and approval by default.",
+   "stars": 784,
+   "description": "Free, copy-paste Claude skills that run your content growth factory — turn ideas + your NotebookLM memory into scroll-stopping Instagram reels. By Ootto.",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
@@ -4509,19 +4519,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "Ootto-AI/claude-content-skills",
-   "path": null,
-   "stars": 776,
-   "description": "Free, copy-paste Claude skills that run your content growth factory — turn ideas + your NotebookLM memory into scroll-stopping Instagram reels. By Ootto.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "WenyuChiou/ai-research-skills",
    "path": null,
-   "stars": 768,
+   "stars": 770,
    "description": "Universal SKILL.md catalog for research workflows: literature review, research design, project memory, manuscript writing, and cross-agent delegation for Claude Code, Codex, Gemini, Cursor, OpenClaw, and generic AI clients.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4531,7 +4531,7 @@
   {
    "repo_full_name": "minhnv0807/ai-business-skills",
    "path": null,
-   "stars": 764,
+   "stars": 769,
    "description": "138 bilingual AI marketing skills (69 VN + 69 Global) for Claude Code, OpenCode, Codex, VS Code. Four role SOP packs — content, design, performance, leader ops — plus strategy, personal brand, AI avatar, dropshipping, design master, knowledge library. 4 regions (US/EU/SEA/LATAM) + Vietnam 2025-2026. Companion: opa-kit.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4551,7 +4551,7 @@
   {
    "repo_full_name": "Boom5426/Nature-Paper-Skills",
    "path": null,
-   "stars": 752,
+   "stars": 754,
    "description": "An AI-powered Scientific Writing Workflow: Agent skills for drafting, revising, auditing, and resubmitting Nature-style journal manuscripts.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4561,7 +4561,7 @@
   {
    "repo_full_name": "zenstory-ai/video-recap-skills",
    "path": null,
-   "stars": 731,
+   "stars": 737,
    "description": "AI 视频解说 Agent 技能包：自动切镜、看画面写解说词、配音混音合成成片，可导出剪映/CapCut 草稿，无需 GPU ｜ Agent skills for narrated video recaps & CapCut drafts",
    "kind": "domain",
    "security_grade": "safe",
@@ -4571,7 +4571,7 @@
   {
    "repo_full_name": "blacktwist/social-media-skills",
    "path": null,
-   "stars": 729,
+   "stars": 730,
    "description": "AI agent skills for social media content strategy, creation, and analysis across text-first platforms",
    "kind": "domain",
    "security_grade": "safe",
@@ -4589,6 +4589,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "social-media-skills/skills",
+   "path": null,
+   "stars": 715,
+   "description": "106 social media skills for AI agents - strategy, writing, video, design, platform growth, publishing, and analytics. Works with Claude, Cursor, OpenClaw, Hermes & 40+ agents.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Shell",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "fayazara/macos-app-skills",
    "path": null,
    "stars": 700,
@@ -4597,16 +4607,6 @@
    "security_grade": "safe",
    "language": "Swift",
    "license": null
-  },
-  {
-   "repo_full_name": "social-media-skills/skills",
-   "path": null,
-   "stars": 700,
-   "description": "106 social media skills for AI agents - strategy, writing, video, design, platform growth, publishing, and analytics. Works with Claude, Cursor, OpenClaw, Hermes & 40+ agents.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Shell",
-   "license": "MIT"
   },
   {
    "repo_full_name": "evanca/flutter-ai-rules",
@@ -4621,7 +4621,7 @@
   {
    "repo_full_name": "haowjy/creative-writing-skills",
    "path": null,
-   "stars": 675,
+   "stars": 678,
    "description": "claude skills focused on creative writing",
    "kind": "domain",
    "security_grade": "safe",
@@ -4629,9 +4629,29 @@
    "license": "Apache-2.0"
   },
   {
+   "repo_full_name": "vivy-yi/xiaohongshu-skills",
+   "path": null,
+   "stars": 666,
+   "description": "139个完整的小红书运营技能 - Claude Code 技能插件系统。覆盖内容创作、账号运营、互动运营、数据分析、电商转化、平台规则、工具生态、营销推广、增长策略9大分类。",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": null,
+   "license": null
+  },
+  {
+   "repo_full_name": "agiprolabs/claude-trading-skills",
+   "path": null,
+   "stars": 665,
+   "description": "68 trading, DeFi, and quantitative finance Agent Skills. Works with Claude Code, Cursor, Codex, Gemini CLI, and 30+ other tools.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "SeanJ1ang/design-judge-skills",
    "path": null,
-   "stars": 663,
+   "stars": 664,
    "description": "Evidence-driven Agent Skills for design award research, evaluation, award matching, entry writing, and submission readiness.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4641,18 +4661,8 @@
   {
    "repo_full_name": "transilienceai/communitytools",
    "path": null,
-   "stars": 661,
+   "stars": 662,
    "description": "Open-source Claude Code skills, agents, and slash commands for AI-powered penetration testing, bug bounty hunting, and security research",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "agiprolabs/claude-trading-skills",
-   "path": null,
-   "stars": 660,
-   "description": "68 trading, DeFi, and quantitative finance Agent Skills. Works with Claude Code, Cursor, Codex, Gemini CLI, and 30+ other tools.",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
@@ -4661,7 +4671,7 @@
   {
    "repo_full_name": "tuzhechen2005/opus-video-skills",
    "path": null,
-   "stars": 659,
+   "stars": 660,
    "description": "Video-making skills for Claude Opus 5.5 in Claude Code — every frame and note generated in code, one skill per style: hand-painted animation, kinetic-typography reels | 用 Claude Opus 5.5 以代码制作视频的技能合集",
    "kind": "domain",
    "security_grade": "safe",
@@ -4681,7 +4691,7 @@
   {
    "repo_full_name": "julianoczkowski/designer-skills",
    "path": null,
-   "stars": 630,
+   "stars": 631,
    "description": "A collection of agent skills for designers who prototype and build with AI coding tools. These skills encode design process so AI follows a structured path instead of producing random output.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4699,19 +4709,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "vivy-yi/xiaohongshu-skills",
-   "path": null,
-   "stars": 609,
-   "description": "139个完整的小红书运营技能 - Claude Code 技能插件系统。覆盖内容创作、账号运营、互动运营、数据分析、电商转化、平台规则、工具生态、营销推广、增长策略9大分类。",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": null,
-   "license": null
-  },
-  {
    "repo_full_name": "nimrodfisher/data-analytics-skills",
    "path": null,
-   "stars": 604,
+   "stars": 606,
    "description": "A comprehensive list of Claude & Codex skills for a wide range of data analytics tasks",
    "kind": "domain",
    "security_grade": "safe",
@@ -4721,7 +4721,7 @@
   {
    "repo_full_name": "rediumvex/ai-video-generator-claude",
    "path": null,
-   "stars": 565,
+   "stars": 569,
    "description": "10 Claude skills that generate studio-quality AI video prompts for Seedance 2.0 on Higgsfield. Viral hooks, SaaS demos, personal brand, faceless content, luxury aesthetic & more.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4739,19 +4739,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "lzwme/finance-quant-skills",
-   "path": null,
-   "stars": 546,
-   "description": "一个面向金融量化交易领域的 Agent Skills 技能维护仓库，主要聚焦A股量化交易。",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": null
-  },
-  {
    "repo_full_name": "AKCodez/higgsfield-claude-skills",
    "path": null,
-   "stars": 545,
+   "stars": 551,
    "description": "19 Claude Code skills for Higgsfield AI — automate image generation, Seedance 2.0 video creation, and full UGC ad pipelines with Playwright browser automation",
    "kind": "domain",
    "security_grade": "safe",
@@ -4761,7 +4751,7 @@
   {
    "repo_full_name": "skydoves/compose-performance-skills",
    "path": null,
-   "stars": 545,
+   "stars": 546,
    "description": "⚡️ A curated library of Agent Skills focused on Jetpack Compose performance.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4769,9 +4759,19 @@
    "license": "Apache-2.0"
   },
   {
+   "repo_full_name": "lzwme/finance-quant-skills",
+   "path": null,
+   "stars": 545,
+   "description": "一个面向金融量化交易领域的 Agent Skills 技能维护仓库，主要聚焦A股量化交易。",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": null
+  },
+  {
    "repo_full_name": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
    "path": null,
-   "stars": 518,
+   "stars": 520,
    "description": "221 AI skills for construction: BIM analysis, cost estimation, scheduling, document control, and automation with Claude Code",
    "kind": "domain",
    "security_grade": "safe",
@@ -4781,7 +4781,7 @@
   {
    "repo_full_name": "fcakyon/phd-skills",
    "path": null,
-   "stars": 514,
+   "stars": 515,
    "description": "PhD Research Skills for AI Agents: paper reproduction, experiment design, paper review, result comparison and more.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4801,12 +4801,22 @@
   {
    "repo_full_name": "jamditis/claude-skills-journalism",
    "path": null,
-   "stars": 494,
+   "stars": 495,
    "description": "Claude Code skills for journalism, media, and academia - verification, FOIA, data journalism, academic writing, and more",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
+  },
+  {
+   "repo_full_name": "menkesu/awesome-pm-skills",
+   "path": null,
+   "stars": 488,
+   "description": "Product management workflows grounded in Lenny's Podcast, for Claude Code, Codex, and Cursor.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "NOASSERTION"
   },
   {
    "repo_full_name": "BrianRWagner/ai-marketing-claude-code-skills",
@@ -4819,19 +4829,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "menkesu/awesome-pm-skills",
-   "path": null,
-   "stars": 487,
-   "description": "Product management workflows grounded in Lenny's Podcast, for Claude Code, Codex, and Cursor.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "NOASSERTION"
-  },
-  {
    "repo_full_name": "arpitg1304/robotics-agent-skills",
    "path": null,
-   "stars": 486,
+   "stars": 487,
    "description": "Agent skills that make AI coding assistants write production-grade robotics software: ROS 2/ROS 1, perception, testing, bringup, security, LeRobot, imitation and reinforcement learning, MuJoCo and Isaac Sim. Plus a harness that verifies robot code in simulation. For Claude Code, Cursor, Copilot and any SKILL.md agent.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4851,7 +4851,7 @@
   {
    "repo_full_name": "GRCEngClub/claude-grc-engineering",
    "path": null,
-   "stars": 461,
+   "stars": 462,
    "description": "Open-source GRC toolkit from the GRC Engineering Club. Claude Code plugins for evidence collection, SCF crosswalks, multi-framework gap reports, OSCAL workflows.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4859,19 +4859,9 @@
    "license": "NOASSERTION"
   },
   {
-   "repo_full_name": "inhouseseo/superseo-skills",
-   "path": null,
-   "stars": 453,
-   "description": "11 Claude skills for SEO: page audits, linkbuilding, article writing, E-E-A-T audits, semantic gap analysis, link building. Methodology from Koray   Tuğberk, Kyle Roof, and Lily Ray, plus a generation-time anti-AI-slop ruleset. Production-tested at InhouseSEO",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": null,
-   "license": "Apache-2.0"
-  },
-  {
    "repo_full_name": "Aperivue/medsci-skills",
    "path": null,
-   "stars": 450,
+   "stars": 455,
    "description": "Agent Skills for medical research: look references up in PubMed, CrossRef and OpenAlex, audit a manuscript against any of 49 reporting guidelines and risk-of-bias tools, plus statistics, figures and submission. For Claude Code, Codex, Cursor and GitHub Copilot. Built by a physician-researcher. MIT.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4879,9 +4869,19 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "inhouseseo/superseo-skills",
+   "path": null,
+   "stars": 454,
+   "description": "11 Claude skills for SEO: page audits, linkbuilding, article writing, E-E-A-T audits, semantic gap analysis, link building. Methodology from Koray   Tuğberk, Kyle Roof, and Lily Ray, plus a generation-time anti-AI-slop ruleset. Production-tested at InhouseSEO",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": null,
+   "license": "Apache-2.0"
+  },
+  {
    "repo_full_name": "BZDmathclub/bzd-math-modeling-skills",
    "path": null,
-   "stars": 439,
+   "stars": 440,
    "description": "数学建模竞赛论文智能评审 Skill，支持 Codex 与 Claude Code，使用近五年国赛评阅细则、评分要点、评分概述等文件以及对应赛题进行蒸馏，并将真正在主观评审中涉及到的各种因素考虑在内，较为完备的复刻完整的评审流程，以便大家能够对自己的论文有较好的定位。",
    "kind": "domain",
    "security_grade": "safe",
@@ -4891,7 +4891,7 @@
   {
    "repo_full_name": "Eyadkelleh/awesome-skills-security",
    "path": null,
-   "stars": 433,
+   "stars": 432,
    "description": "Security testing toolkit for AI Agent: curated SecLists wordlists, injection payloads, and expert agents for authorized pentesting, CTFs, and bug bounties",
    "kind": "domain",
    "security_grade": "safe",
@@ -4899,20 +4899,20 @@
    "license": null
   },
   {
-   "repo_full_name": "Jaganpro/sf-skills",
+   "repo_full_name": "kangarooking/director-skills",
    "path": null,
-   "stars": 419,
-   "description": "[ARCHIVED — migrated to forcedotcom/afv-library] Salesforce Skills for Agentic Coding Tools — Apex, Flow, LWC, SOQL, Agentforce, Data Cloud, OmniStudio. Read-only archive; active development continues at github.com/forcedotcom/afv-library.",
+   "stars": 422,
+   "description": "导演Skill：面向 AI 视频创作的开源 Agent Skills | Director Skills: Open-source Agent Skills for AI video creation.",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
   },
   {
-   "repo_full_name": "kangarooking/director-skills",
+   "repo_full_name": "Jaganpro/sf-skills",
    "path": null,
-   "stars": 417,
-   "description": "导演Skill：面向 AI 视频创作的开源 Agent Skills | Director Skills: Open-source Agent Skills for AI video creation.",
+   "stars": 419,
+   "description": "[ARCHIVED — migrated to forcedotcom/afv-library] Salesforce Skills for Agentic Coding Tools — Apex, Flow, LWC, SOQL, Agentforce, Data Cloud, OmniStudio. Read-only archive; active development continues at github.com/forcedotcom/afv-library.",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
@@ -4931,7 +4931,7 @@
   {
    "repo_full_name": "rrezartprebreza/spring-boot-skills",
    "path": null,
-   "stars": 392,
+   "stars": 394,
    "description": "Production-grade Claude Code and Codex skills for Spring Boot developers",
    "kind": "domain",
    "security_grade": "safe",
@@ -4941,7 +4941,7 @@
   {
    "repo_full_name": "mysticaltech/marketingskills",
    "path": null,
-   "stars": 389,
+   "stars": 390,
    "description": "Marketing skills for AI agents (Agent Skills spec). Fork of coreyhaines31/marketingskills with pre-built .skill files for easy installation.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4951,7 +4951,7 @@
   {
    "repo_full_name": "superagents-lab/xcode27-skills",
    "path": null,
-   "stars": 381,
+   "stars": 382,
    "description": "Apple's official Agent Skills exported from Xcode 27 — SwiftUI, UIKit modernization, Swift Testing, C bounds-safety, and security hardening for AI coding agents.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4981,7 +4981,7 @@
   {
    "repo_full_name": "tommyjepsen/awesome-ux-skills",
    "path": null,
-   "stars": 375,
+   "stars": 376,
    "description": "UX & AI Product designs skills for Claude, Codex etc.",
    "kind": "domain",
    "security_grade": "safe",
@@ -4999,6 +4999,26 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "iart-ai/motion-design-skills",
+   "path": null,
+   "stars": 366,
+   "description": "Motion design fundamentals, engines, and brand elements as installable Claude Code skills — timing, typography, color, composition, After Effects, Remotion, logos, and backgrounds.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Prisma-Labs-Dev/apple-skills",
+   "path": null,
+   "stars": 364,
+   "description": "Apple development skills for Claude Code and Codex — latest iOS 26+ APIs, SwiftUI, Liquid Glass, and more",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "YANZHANLIN/ielts-claude-skills",
    "path": null,
    "stars": 364,
@@ -5009,29 +5029,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "iart-ai/motion-design-skills",
-   "path": null,
-   "stars": 364,
-   "description": "Motion design fundamentals, engines, and brand elements as installable Claude Code skills — timing, typography, color, composition, After Effects, Remotion, logos, and backgrounds.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "HTML",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "Prisma-Labs-Dev/apple-skills",
-   "path": null,
-   "stars": 363,
-   "description": "Apple development skills for Claude Code and Codex — latest iOS 26+ APIs, SwiftUI, Liquid Glass, and more",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "AIDevGTM/gtm-cofounder",
    "path": null,
-   "stars": 357,
+   "stars": 358,
    "description": "#1 Product of The Day @ Product Hunt. The GTM co-founder you don't have. Open-source GTM Agent Skills for developer tools and AI products, for founders, GTM hires, and founding AEs: positioning, first users, launch, pricing. Sharpened by Frankl & Czakon. MIT.",
    "kind": "domain",
    "security_grade": "safe",
@@ -5041,7 +5041,7 @@
   {
    "repo_full_name": "akin-ozer/cc-devops-skills",
    "path": null,
-   "stars": 356,
+   "stars": 357,
    "description": "DevOps skills for Claude Code and Codex.",
    "kind": "domain",
    "security_grade": "safe",
@@ -5051,7 +5051,7 @@
   {
    "repo_full_name": "naodeng/awesome-qa-skills",
    "path": null,
-   "stars": 355,
+   "stars": 356,
    "description": "Bilingual Agent Skills for software testing and QA workflows from requirements through release. Independently installable for Codex, Claude Code, Cursor, and compatible coding agents. Licensed under PolyForm Noncommercial 1.0.0.",
    "kind": "domain",
    "security_grade": "safe",
@@ -5061,7 +5061,7 @@
   {
    "repo_full_name": "N1arko/redaktura-skills",
    "path": null,
-   "stars": 354,
+   "stars": 355,
    "description": "Agent Skills for Russian editing, writing, editorial policy, promo copy, posts, UX copy, and page design.",
    "kind": "domain",
    "security_grade": "safe",
@@ -5101,7 +5101,7 @@
   {
    "repo_full_name": "JoelLewis/finance_skills",
    "path": null,
-   "stars": 315,
+   "stars": 317,
    "description": "Claude Code skill plugins for financial services — 81 skills across 7 domain plugins covering investment management, compliance, advisory practice, trading, and operations.",
    "kind": "domain",
    "security_grade": "safe",
@@ -5111,7 +5111,7 @@
   {
    "repo_full_name": "ivangfalco/ads-skills",
    "path": null,
-   "stars": 306,
+   "stars": 307,
    "description": "Ivan Falco's Ads Skills for Claude Code - LinkedIn, Meta, and Google Ads. 40+ strategy files, 39 API scripts. Built by the Head of Growth at ColdIQ.",
    "kind": "domain",
    "security_grade": "safe",
@@ -5121,7 +5121,7 @@
   {
    "repo_full_name": "stevenflanagan1/social-ai-team",
    "path": null,
-   "stars": 295,
+   "stars": 296,
    "description": "Claude Code skills for social media — a complete AI social team for SMBs. Brand setup, content calendar, captions, creative, and performance review.",
    "kind": "domain",
    "security_grade": "safe",
@@ -5159,6 +5159,16 @@
    "license": null
   },
   {
+   "repo_full_name": "ai4s-research/ai4s-skills",
+   "path": null,
+   "stars": 286,
+   "description": "Open-source agent skills for AI for Science: topic exploration, literature survey, experiments, paper writing, and integrity audit — driven by any coding agent.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "intertwine/dspy-agent-skills",
    "path": null,
    "stars": 285,
@@ -5169,19 +5179,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "ai4s-research/ai4s-skills",
-   "path": null,
-   "stars": 284,
-   "description": "Open-source agent skills for AI for Science: topic exploration, literature survey, experiments, paper writing, and integrity audit — driven by any coding agent.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "RobLe3/cc-blender-skill",
    "path": null,
-   "stars": 278,
+   "stars": 281,
    "description": "Claude Code skill plugin: drive Blender 5.x like a senior 3D artist via natural language. 10 chain-loadable skills (modeling, materials, lighting, cameras, rendering, animation, export, wireframe-to-3d, pro-workflow). Validated on 6 scene classes.",
    "kind": "domain",
    "security_grade": "safe",
@@ -5191,7 +5191,7 @@
   {
    "repo_full_name": "SuperMe-AI-Skills/niw-skill-suite",
    "path": null,
-   "stars": 276,
+   "stars": 277,
    "description": "Open-source AI skills and plugins for EB-1 and EB-2 NIW immigration petitions — from evidence organization to RFE response.",
    "kind": "domain",
    "security_grade": "safe",
@@ -5201,7 +5201,7 @@
   {
    "repo_full_name": "VeraSuperHub/niw-skill-suite",
    "path": null,
-   "stars": 276,
+   "stars": 277,
    "description": "Open-source AI skills and plugins for EB-1 and EB-2 NIW immigration petitions — from evidence organization to RFE response.",
    "kind": "domain",
    "security_grade": "safe",
@@ -5219,6 +5219,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "franklee16/academic-research-skills",
+   "path": null,
+   "stars": 267,
+   "description": "Comprehensive collection of Claude Code skills for academic research in economics, finance, and social sciences",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Stata",
+   "license": null
+  },
+  {
    "repo_full_name": "ArabelaTso/Skills-4-SE",
    "path": null,
    "stars": 266,
@@ -5229,33 +5239,23 @@
    "license": "Apache-2.0"
   },
   {
-   "repo_full_name": "franklee16/academic-research-skills",
-   "path": null,
-   "stars": 266,
-   "description": "Comprehensive collection of Claude Code skills for academic research in economics, finance, and social sciences",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Stata",
-   "license": null
-  },
-  {
-   "repo_full_name": "LLMQuant/skills",
-   "path": null,
-   "stars": 260,
-   "description": "Reusable Skills for LLMQuant Agent, Claude Code, Claude.ai, Cursor, Hermes Agent, OpenClaw and Codex, grounded in LLMQuant Data",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Shell",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "xianyu110/ecommerce-image-skills",
    "path": null,
-   "stars": 260,
+   "stars": 263,
    "description": "12 电商出图 Agent Skills for Claude Code / Codex / Cursor · GPT Image 2.5 (Flare/Sunburst) · Amazon 白底主图, A+, 场景图, 模特图, 小红书封面, 淘宝详情页",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "LLMQuant/skills",
+   "path": null,
+   "stars": 261,
+   "description": "Reusable Skills for LLMQuant Agent, Claude Code, Claude.ai, Cursor, Hermes Agent, OpenClaw and Codex, grounded in LLMQuant Data",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Shell",
    "license": "MIT"
   },
   {
@@ -5271,7 +5271,7 @@
   {
    "repo_full_name": "rohasnagpal/legal-ai-skills",
    "path": null,
-   "stars": 256,
+   "stars": 257,
    "description": "Set Up an AI-Powered Full-Service Law Firm in 90 Seconds",
    "kind": "domain",
    "security_grade": "safe",
@@ -5279,23 +5279,23 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "elvismdev/claude-wordpress-skills",
-   "path": null,
-   "stars": 249,
-   "description": "Professional WordPress engineering skills for Claude Code - performance optimization, security auditing, Gutenberg block development, and theme/plugin best practices.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": null,
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "jherrodthomas/robotics-skills-suite",
    "path": null,
-   "stars": 248,
+   "stars": 249,
    "description": "76 audit-ready Claude skills automating the industrial robot, cobot, AMR, ROS2, V&V, AI/ML, and IEC 62443 lifecycle. 38 builder + reviewer pairs anchored to ISO 10218, 13849, 62061, 12100, 9283, 15066, 3691-4, and IEC 62443.",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "elvismdev/claude-wordpress-skills",
+   "path": null,
+   "stars": 248,
+   "description": "Professional WordPress engineering skills for Claude Code - performance optimization, security auditing, Gutenberg block development, and theme/plugin best practices.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": null,
    "license": "MIT"
   },
   {
@@ -5311,7 +5311,7 @@
   {
    "repo_full_name": "AgentSecOps/SecOpsAgentKit",
    "path": null,
-   "stars": 245,
+   "stars": 246,
    "description": "Security operations toolkit for AI coding agents. Give Claude Code 25+ skills to catch vulnerabilities, scan containers, detect secrets, and enforce policies automatically.",
    "kind": "domain",
    "security_grade": "safe",
@@ -5339,6 +5339,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "sergebulaev/x-skills",
+   "path": null,
+   "stars": 241,
+   "description": "X (Twitter) marketing skills for Claude Code and Codex: write tweets, threads, and replies in your voice, strip AI tells, and publish via Publora. Open source, MIT. Content engineering by Creative Content Crafts.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "seranking/seo-skills",
    "path": null,
    "stars": 239,
@@ -5359,23 +5369,23 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "sergebulaev/x-skills",
-   "path": null,
-   "stars": 236,
-   "description": "X (Twitter) marketing skills for Claude Code and Codex: write tweets, threads, and replies in your voice, strip AI tells, and publish via Publora. Open source, MIT. Content engineering by Creative Content Crafts.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "ADScanPro/Claude-AD",
    "path": null,
-   "stars": 232,
+   "stars": 234,
    "description": "Active Directory pentest methodology for Claude Code: skills, agents and slash commands for internal AD red-team work (Kerberoasting, ADCS ESC1-17, DCSync, ACL abuse, NTLM relay, delegation), with per-technique OPSEC/telemetry notes. Drives netexec, impacket, certipy, bloodyAD, BloodHound CE.",
    "kind": "domain",
    "security_grade": "safe",
    "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "xianyu110/ecommerce-video-skills",
+   "path": null,
+   "stars": 231,
+   "description": "12 个电商短视频 Agent Skills：3秒钩子、卖点分镜、图生视频提示词、edge-tts 配音、字幕花字、ffmpeg 自动成片、抖音/TikTok Shop/视频号导出、直播切片、多语言配音、封面A/B · Claude Code / Codex / Cursor",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Python",
    "license": "MIT"
   },
   {
@@ -5387,16 +5397,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": null
-  },
-  {
-   "repo_full_name": "xianyu110/ecommerce-video-skills",
-   "path": null,
-   "stars": 226,
-   "description": "12 个电商短视频 Agent Skills：3秒钩子、卖点分镜、图生视频提示词、edge-tts 配音、字幕花字、ffmpeg 自动成片、抖音/TikTok Shop/视频号导出、直播切片、多语言配音、封面A/B · Claude Code / Codex / Cursor",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
   },
   {
    "repo_full_name": "ab604/claude-code-r-skills",
@@ -5431,7 +5431,7 @@
   {
    "repo_full_name": "Infrasity-Labs/dev-gtm-claude-skills",
    "path": null,
-   "stars": 213,
+   "stars": 212,
    "description": "Open-source Claude skills for GEO, AI discoverability, and developer GTM workflows. Built for developer-focused companies that want their documentation to be found, parsed, and cited by AI systems.",
    "kind": "domain",
    "security_grade": "safe",
@@ -5459,6 +5459,16 @@
    "license": null
   },
   {
+   "repo_full_name": "machina-exm/film-studio-skills",
+   "path": null,
+   "stars": 211,
+   "description": "7 installable agent skills that run the pipeline behind $2M AI video productions — script to locked, generation-ready shot prompts. Claude Code · Codex · Hermes · OpenCode",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": null,
+   "license": null
+  },
+  {
    "repo_full_name": "40RTY-ai/shopify-admin-skills",
    "path": null,
    "stars": 210,
@@ -5467,16 +5477,6 @@
    "security_grade": "safe",
    "language": "Astro",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "machina-exm/film-studio-skills",
-   "path": null,
-   "stars": 210,
-   "description": "7 installable agent skills that run the pipeline behind $2M AI video productions — script to locked, generation-ready shot prompts. Claude Code · Codex · Hermes · OpenCode",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": null,
-   "license": null
   },
   {
    "repo_full_name": "senlindesign/claude2figma",
@@ -5489,6 +5489,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "Miint-Sunny/nai5-prompting",
+   "path": null,
+   "stars": 209,
+   "description": "教 AI 写 NovelAI Diffusion V5 提示词的 skill：11 个拆分技能（构思＋写法）为主，另有合并版、单文件版和 4 千字的极简版；Agent Skills 标准封装。",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": null,
+   "license": "GPL-3.0"
+  },
+  {
    "repo_full_name": "cxuu/golang-skills",
    "path": null,
    "stars": 209,
@@ -5497,16 +5507,6 @@
    "security_grade": "safe",
    "language": "HTML",
    "license": "Apache-2.0"
-  },
-  {
-   "repo_full_name": "Miint-Sunny/nai5-prompting",
-   "path": null,
-   "stars": 207,
-   "description": "教 AI 写 NovelAI Diffusion V5 提示词的 skill：11 个拆分技能（构思＋写法）为主，另有合并版、单文件版和 4 千字的极简版；Agent Skills 标准封装。",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": null,
-   "license": "GPL-3.0"
   },
   {
    "repo_full_name": "sivaprasadreddy/sivalabs-agent-skills",
@@ -5522,7 +5522,7 @@
    "repo_full_name": "tance-mang/chinese-webnovel-skills",
    "path": null,
    "stars": 201,
-   "description": "中文网文写作工具包 · Chinese web-novel writing toolkit (23 skills) — a Claude Code plugin, also works in ChatGPT / DeepSeek / Gemini",
+   "description": "AI writing toolkit for Chinese and English fiction, mysteries, plot twists, professional research, screenplays and long-form storytelling. Skills, CLI and Web Studio.",
    "kind": "domain",
    "security_grade": "safe",
    "language": "JavaScript",
@@ -5549,6 +5549,26 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "cuellarfr/design-skills",
+   "path": null,
+   "stars": 197,
+   "description": "UX and design skills for Claude Code — research, critique, accessibility, journey mapping and more.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "smnandre/symfony-ux-skills",
+   "path": null,
+   "stars": 196,
+   "description": "Symfony UX Agent Skills for Claude, Gemini, Codex. Live Component, Twig Component, Turbo, Stimulus, Toolkit, Upload, Twig to create modern front-end interfaces in Symfony web apps",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "frappe/skills",
    "path": null,
    "stars": 195,
@@ -5559,23 +5579,23 @@
    "license": null
   },
   {
-   "repo_full_name": "smnandre/symfony-ux-skills",
-   "path": null,
-   "stars": 195,
-   "description": "Symfony UX Agent Skills for Claude, Gemini, Codex. Live Component, Twig Component, Turbo, Stimulus, Toolkit, Upload, Twig to create modern front-end interfaces in Symfony web apps",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": null,
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "cuic19053-hue/awesome-student-ai-skills",
    "path": null,
-   "stars": 191,
+   "stars": 192,
    "description": "面向大学生的开源 AI 申报材料工作台，覆盖大创、挑战杯、奖学金等 35 个申报场景。上传学校通知和项目资料，查找原文依据，逐章起草和核对，最后导出可编辑的 Word 文档。",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "zhaji2333/CkSKILLS",
+   "path": null,
+   "stars": 190,
+   "description": "面向真实安全评估（SRC/红队攻防/渗透测试）的 Agent 技能库：把顶尖安全研究员的方法论沉淀为可调度、可复用的 Skill 资产；",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Markdown",
    "license": "MIT"
   },
   {
@@ -5589,20 +5609,20 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "zhaji2333/CkSKILLS",
-   "path": null,
-   "stars": 189,
-   "description": "面向真实安全评估（SRC/红队攻防/渗透测试）的 Agent 技能库：把顶尖安全研究员的方法论沉淀为可调度、可复用的 Skill 资产；",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Markdown",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "zubair-trabzada/dataforseo-claude",
    "path": null,
    "stars": 189,
    "description": "SEO Agency Killer for Claude Code — powered by DataForSEO. 13 skills + 5 subagents for keyword research, rank tracking, backlink audits, technical crawls, competitor analysis, and PDF reporting. One-command install.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "sergebulaev/tiktok-skills",
+   "path": null,
+   "stars": 188,
+   "description": "TikTok marketing skills for Claude Code and Codex: 3-second video hooks, captions, trend mapping, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Content Crafts.",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
@@ -5619,16 +5639,6 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "sergebulaev/tiktok-skills",
-   "path": null,
-   "stars": 186,
-   "description": "TikTok marketing skills for Claude Code and Codex: 3-second video hooks, captions, trend mapping, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Content Crafts.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "davidortinau/maui-skills",
    "path": null,
    "stars": 185,
@@ -5636,6 +5646,16 @@
    "kind": "domain",
    "security_grade": "safe",
    "language": "C#",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "sergebulaev/facebook-skills",
+   "path": null,
+   "stars": 185,
+   "description": "Facebook Pages marketing skills for Claude Code and Codex: high-share posts, hooks, engagement replies, and a weekly plan. Publish via Publora. Open source, MIT. Content engineering by Creative Content Crafts.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Python",
    "license": "MIT"
   },
   {
@@ -5649,14 +5669,24 @@
    "license": "Apache-2.0"
   },
   {
-   "repo_full_name": "sergebulaev/facebook-skills",
+   "repo_full_name": "proyecto26/system-design-skills",
    "path": null,
-   "stars": 180,
-   "description": "Facebook Pages marketing skills for Claude Code and Codex: high-share posts, hooks, engagement replies, and a weekly plan. Publish via Publora. Open source, MIT. Content engineering by Creative Content Crafts.",
+   "stars": 179,
+   "description": "A divide-and-conquer wiki of system-design skills for Claude Code — reason about scalable systems, don't memorize architectures.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Yila-AI/awesome-research-skills",
+   "path": null,
+   "stars": 178,
+   "description": "Open-source Agent Skills for planning, drafting, revising, and polishing SCI/SSCI papers—while preserving evidence, citations, and claim strength.",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
-   "license": "MIT"
+   "license": "Apache-2.0"
   },
   {
    "repo_full_name": "adaptyvbio/protein-design-skills",
@@ -5669,16 +5699,6 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "proyecto26/system-design-skills",
-   "path": null,
-   "stars": 178,
-   "description": "A divide-and-conquer wiki of system-design skills for Claude Code — reason about scalable systems, don't memorize architectures.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "luoling8192/ai-coding-principles",
    "path": null,
    "stars": 177,
@@ -5687,16 +5707,6 @@
    "security_grade": "safe",
    "language": null,
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "Yila-AI/awesome-research-skills",
-   "path": null,
-   "stars": 176,
-   "description": "Open-source Agent Skills for planning, drafting, revising, and polishing SCI/SSCI papers—while preserving evidence, citations, and claim strength.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "Apache-2.0"
   },
   {
    "repo_full_name": "bradfeld/ceos",
@@ -5729,34 +5739,24 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "cuellarfr/design-skills",
-   "path": null,
-   "stars": 168,
-   "description": "UX and design skills for Claude Code — research, critique, accessibility, journey mapping and more.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "HTML",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "garrettjsmith/localseoskills",
-   "path": null,
-   "stars": 168,
-   "description": "Open-source Local SEO skills for local AI search visibility — skills, tool integrations, and automation templates that turn AI LLMs like Claude into a Local SEO expert.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "PowerShell",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "ahacker-1/cre-agent-skills",
    "path": null,
-   "stars": 167,
+   "stars": 169,
    "description": "Commercial real estate AI agent skills for CRE underwriting, due diligence, financing, leasing, brokerage, legal and closing workflows. Plain files for Claude Code, Codex, Grok, Gemini, ChatGPT and other AI tools.",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
    "license": "Apache-2.0"
+  },
+  {
+   "repo_full_name": "garrettjsmith/localseoskills",
+   "path": null,
+   "stars": 169,
+   "description": "Open-source Local SEO skills for local AI search visibility — skills, tool integrations, and automation templates that turn AI LLMs like Claude into a Local SEO expert.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "PowerShell",
+   "license": "MIT"
   },
   {
    "repo_full_name": "AlexZio00/sovereign-skills",
@@ -5779,6 +5779,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "flonat/claude-research",
+   "path": null,
+   "stars": 162,
+   "description": "Shareable Claude Code + Codex infrastructure for PhD researchers — skills, agents, hooks, and rules for academic workflows",
+   "kind": "domain",
+   "security_grade": "caution",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "chongdashu/vibejam-starter-pack",
    "path": null,
    "stars": 160,
@@ -5787,16 +5797,6 @@
    "security_grade": "safe",
    "language": "HTML",
    "license": null
-  },
-  {
-   "repo_full_name": "flonat/claude-research",
-   "path": null,
-   "stars": 160,
-   "description": "Shareable Claude Code + Codex infrastructure for PhD researchers — skills, agents, hooks, and rules for academic workflows",
-   "kind": "domain",
-   "security_grade": "caution",
-   "language": "Python",
-   "license": "MIT"
   },
   {
    "repo_full_name": "simulink/skills",
@@ -5829,6 +5829,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "abullaisi/upwork-skills",
+   "path": null,
+   "stars": 155,
+   "description": "AI agent skills for Upwork freelancers, from a real Top Rated Plus playbook. Free, open, community-written. Not affiliated with Upwork.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "probabl-ai/skills",
    "path": null,
    "stars": 155,
@@ -5851,7 +5861,7 @@
   {
    "repo_full_name": "jianshuo/claude-skills",
    "path": null,
-   "stars": 151,
+   "stars": 152,
    "description": "13 Claude Code skills for video production (transcribe / translate / dub / multicam / subtitles / reframe) + WeChat publishing. Compatible with Claude Code, OpenAI Codex CLI, Cursor, Gemini.",
    "kind": "domain",
    "security_grade": "safe",
@@ -5859,14 +5869,14 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "abullaisi/upwork-skills",
+   "repo_full_name": "kangise/ecommerce-ai-skills",
    "path": null,
-   "stars": 150,
-   "description": "AI agent skills for Upwork freelancers, from a real Top Rated Plus playbook. Free, open, community-written. Not affiliated with Upwork.",
+   "stars": 152,
+   "description": "Cross-border e-commerce AI knowledge base, read by people and installed by agents: 69 trilingual guides, 878 prompts, a 100-entity / 322-constraint ontology, and 9 skills as a Claude Code plugin or over MCP. Factual claims are dated and CI-verified. CC0.",
    "kind": "domain",
    "security_grade": "safe",
-   "language": null,
-   "license": "MIT"
+   "language": "Python",
+   "license": "CC0-1.0"
   },
   {
    "repo_full_name": "undeadlist/claude-code-agents",
@@ -5881,7 +5891,7 @@
   {
    "repo_full_name": "sergebulaev/youtube-skills",
    "path": null,
-   "stars": 146,
+   "stars": 148,
    "description": "YouTube and YouTube Shorts marketing skills for Claude Code and Codex: high-CTR titles, SEO descriptions, retention hooks, thumbnails, and a content plan. Publish via Publora. MIT. Content engineering by Creative Content Crafts.",
    "kind": "domain",
    "security_grade": "safe",
@@ -5891,7 +5901,7 @@
   {
    "repo_full_name": "haikow/claude-reverse-skills",
    "path": null,
-   "stars": 145,
+   "stars": 146,
    "description": "Claude Code 逆向工程 skill 集合 (apk/ida/radare2/js) + IDA MCP 接入，跨平台 Linux/Mac/Windows",
    "kind": "domain",
    "security_grade": "safe",
@@ -5899,14 +5909,14 @@
    "license": null
   },
   {
-   "repo_full_name": "kangise/ecommerce-ai-skills",
+   "repo_full_name": "growthack88/growth-marketing-os",
    "path": null,
-   "stars": 145,
-   "description": "Cross-border e-commerce AI knowledge base, read by people and installed by agents: 69 trilingual guides, 878 prompts, a 100-entity / 322-constraint ontology, and 9 skills as a Claude Code plugin or over MCP. Factual claims are dated and CI-verified. CC0.",
+   "stars": 143,
+   "description": "Growth Marketing OS | Mahmoud Omar — open-source AI marketing prompts, Claude skills, agents & growth playbooks (EN + AR)",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
-   "license": "CC0-1.0"
+   "license": "MIT"
   },
   {
    "repo_full_name": "cookjohn/wos-skills",
@@ -5917,16 +5927,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": null
-  },
-  {
-   "repo_full_name": "growthack88/growth-marketing-os",
-   "path": null,
-   "stars": 142,
-   "description": "Growth Marketing OS | Mahmoud Omar — open-source AI marketing prompts, Claude skills, agents & growth playbooks (EN + AR)",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
   },
   {
    "repo_full_name": "flysheep-ai/education-skills",
@@ -6021,7 +6021,7 @@
   {
    "repo_full_name": "OmidZamani/dspy-skills",
    "path": null,
-   "stars": 129,
+   "stars": 130,
    "description": "Collection of Claude Skills for DSPy framework - program language models, optimize prompts, and build RAG pipelines systematically",
    "kind": "domain",
    "security_grade": "safe",
@@ -6079,6 +6079,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "SciMate-AI/HPC-Skills",
+   "path": null,
+   "stars": 124,
+   "description": "Portable agent skills for High Performance Computing workflows across OpenFOAM, SU2, LS-DYNA, FEniCS, CalculiX, ElmerFEM, PETSc, hypre, Trilinos, LAMMPS, GROMACS, Quantum ESPRESSO, VASP, Gaussian, ParaView, and Gmsh, plus MPI, GPU, Spack, reproducible toolchains, and cluster orchestration.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "st0012/ruby-skills",
    "path": null,
    "stars": 124,
@@ -6086,16 +6096,6 @@
    "kind": "domain",
    "security_grade": "safe",
    "language": "Shell",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "SciMate-AI/HPC-Skills",
-   "path": null,
-   "stars": 123,
-   "description": "Portable agent skills for High Performance Computing workflows across OpenFOAM, SU2, LS-DYNA, FEniCS, CalculiX, ElmerFEM, PETSc, hypre, Trilinos, LAMMPS, GROMACS, Quantum ESPRESSO, VASP, Gaussian, ParaView, and Gmsh, plus MPI, GPU, Spack, reproducible toolchains, and cluster orchestration.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
    "license": "MIT"
   },
   {
@@ -6111,7 +6111,7 @@
   {
    "repo_full_name": "lintsinghua/paint-mv-skills",
    "path": null,
-   "stars": 118,
+   "stars": 119,
    "description": "Agent skills that turn a song and its lyrics into a hand-painted watercolour music video (p5.brush + headless Chrome + ffmpeg), following PDoomVideo's pipeline",
    "kind": "domain",
    "security_grade": "safe",
@@ -6121,7 +6121,7 @@
   {
    "repo_full_name": "solanabr/ai-kit",
    "path": null,
-   "stars": 116,
+   "stars": 117,
    "description": "Claude Code / Codex / AI configs for the expert Solana builder. CLAUDE.md, agents, commands, hooks, rules, skills and settings across Web, Anchor, Pinnochio, Unity, Mobile, security and more.",
    "kind": "domain",
    "security_grade": "safe",
@@ -6131,7 +6131,7 @@
   {
    "repo_full_name": "iPlug3/audio-plugin-dev-skills",
    "path": null,
-   "stars": 114,
+   "stars": 115,
    "description": "Claude Code marketplace for audio plugin development skills.",
    "kind": "domain",
    "security_grade": "safe",
@@ -6181,22 +6181,12 @@
   {
    "repo_full_name": "whystrohm/shotkit",
    "path": null,
-   "stars": 109,
+   "stars": 110,
    "description": "Plan and review films shot by shot. A Claude Code plugin and Canvas for Mac.",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
    "license": "Apache-2.0"
-  },
-  {
-   "repo_full_name": "hookdeck/webhook-skills",
-   "path": null,
-   "stars": 105,
-   "description": "Webhook integration skills for AI coding agents (Claude Code, Cursor, Copilot). Step-by-step guidance for setting up webhook receivers, signature verification, and event handling for Stripe, Shopify, GitHub, and more. Built on the Agent Skills specification.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "MIT"
   },
   {
    "repo_full_name": "nealcaren/social-data-analysis",
@@ -6219,19 +6209,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "morankor/theorist-toolbox",
-   "path": null,
-   "stars": 102,
-   "description": "A toolkit of Claude Code skills for doing economic theory with LLMs: math-proof (single-pass proving), codex-math (adversarial verification), and co-math (multi-agent proof projects). With a VCG-for-grade-inflation case study.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "Power-Agent/PowerSkills",
    "path": null,
-   "stars": 101,
+   "stars": 104,
    "description": "PowerSkills are some Agent Skills for power system analysis. This repository provides AI agents with specialized knowledge and instructions for performing power system simulations, analysis, and optimization using various power system software tools.",
    "kind": "domain",
    "security_grade": "safe",
@@ -6239,13 +6219,33 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "hookdeck/webhook-skills",
+   "path": null,
+   "stars": 104,
+   "description": "Webhook integration skills for AI coding agents (Claude Code, Cursor, Copilot). Step-by-step guidance for setting up webhook receivers, signature verification, and event handling for Stripe, Shopify, GitHub, and more. Built on the Agent Skills specification.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "fagemx/gstack-game",
    "path": null,
-   "stars": 100,
+   "stars": 102,
    "description": "Game development skills for Claude Code, from early design reviews to playtesting and release checks. Built on gstack.",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Go Template",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "morankor/theorist-toolbox",
+   "path": null,
+   "stars": 102,
+   "description": "A toolkit of Claude Code skills for doing economic theory with LLMs: math-proof (single-pass proving), codex-math (adversarial verification), and co-math (multi-agent proof projects). With a VCG-for-grade-inflation case study.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Python",
    "license": "MIT"
   },
   {
@@ -6281,7 +6281,7 @@
   {
    "repo_full_name": "Dev-GOM/claude-code-marketplace",
    "path": null,
-   "stars": 97,
+   "stars": 98,
    "description": "Claude Code plugins & extensions - Hooks, commands, and agents for developer productivity and workflow automation",
    "kind": "domain",
    "security_grade": "safe",
@@ -6505,7 +6505,7 @@
    "description": "AI agent skills for Catalyst by Zoho — enables Claude, Gemini, Cursor, Copilot, and Windsurf to write deployment-ready Catalyst code, recommend architecture, and manage infrastructure via Zoho MCP.",
    "kind": "domain",
    "security_grade": "safe",
-   "language": "Shell",
+   "language": "JavaScript",
    "license": "Apache-2.0"
   },
   {
@@ -6526,6 +6526,26 @@
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "kangarooking/X-growth-skills",
+   "path": null,
+   "stars": 82,
+   "description": "15 practical Agent skills for launching, growing, and monetizing an X account.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "mastepanoski/claude-skills",
+   "path": null,
+   "stars": 82,
+   "description": "UX/UI evaluation, AI governance, and AI security skills for AI coding assistants. Audit interfaces with Nielsen heuristics, WCAG, Don Norman principles. Assess AI risk with NIST AI RMF, ISO 42001, OWASP LLM Top 10, and OWASP AI Testing Guide.",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "JavaScript",
    "license": "MIT"
   },
   {
@@ -6559,26 +6579,6 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "kangarooking/X-growth-skills",
-   "path": null,
-   "stars": 81,
-   "description": "15 practical Agent skills for launching, growing, and monetizing an X account.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": null,
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "mastepanoski/claude-skills",
-   "path": null,
-   "stars": 81,
-   "description": "UX/UI evaluation, AI governance, and AI security skills for AI coding assistants. Audit interfaces with Nielsen heuristics, WCAG, Don Norman principles. Assess AI risk with NIST AI RMF, ISO 42001, OWASP LLM Top 10, and OWASP AI Testing Guide.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "keinsaasforever/gtm-pipeline-skills",
    "path": null,
    "stars": 80,
@@ -6593,6 +6593,16 @@
    "path": null,
    "stars": 80,
    "description": "34 AI agent skills for marketing tasks, built for Claude Code and similar AI coding assistants",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "lubusIN/frappe-skills",
+   "path": null,
+   "stars": 79,
+   "description": "Frappe Agent Skills gives AI coding assistants structured Frappe knowledge for DocTypes, APIs, Desk customization, frontend apps, reports, testing, and production patterns.",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
@@ -6626,16 +6636,6 @@
    "kind": "domain",
    "security_grade": "safe",
    "language": "TypeScript",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "lubusIN/frappe-skills",
-   "path": null,
-   "stars": 78,
-   "description": "Frappe Agent Skills gives AI coding assistants structured Frappe knowledge for DocTypes, APIs, Desk customization, frontend apps, reports, testing, and production patterns.",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
    "license": "MIT"
   },
   {
@@ -6729,6 +6729,16 @@
    "license": "NOASSERTION"
   },
   {
+   "repo_full_name": "naiersaidane/claude-mastery",
+   "path": null,
+   "stars": 72,
+   "description": "Skills Claude Code de la formation Claude Mastery — interroge, cadre, planifie, design, investigue, illustre",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "ysyecust/everything-claude-code",
    "path": null,
    "stars": 72,
@@ -6749,10 +6759,10 @@
    "license": null
   },
   {
-   "repo_full_name": "naiersaidane/claude-mastery",
+   "repo_full_name": "genli-ai/market-research-skills",
    "path": null,
    "stars": 71,
-   "description": "Skills Claude Code de la formation Claude Mastery — interroge, cadre, planifie, design, investigue, illustre",
+   "description": "Turn Claude into a disciplined research analyst — verify facts against primary sources, brief any topic, draft flagship reports. Standalone or chained; runs across LLM terminals. | 把 Claude 变成讲纪律的研究分析师：核实事实、主题简报、旗舰研报，引用一手来源、绝不造数；可单用或串联，跨 LLM 终端。",
    "kind": "domain",
    "security_grade": "safe",
    "language": "Python",
@@ -6779,16 +6789,6 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "genli-ai/market-research-skills",
-   "path": null,
-   "stars": 70,
-   "description": "Turn Claude into a disciplined research analyst — verify facts against primary sources, brief any topic, draft flagship reports. Standalone or chained; runs across LLM terminals. | 把 Claude 变成讲纪律的研究分析师：核实事实、主题简报、旗舰研报，引用一手来源、绝不造数；可单用或串联，跨 LLM 终端。",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "TsCarpe/claude-sdlc-skills",
    "path": null,
    "stars": 69,
@@ -6801,7 +6801,7 @@
   {
    "repo_full_name": "phazurlabs/sumi",
    "path": null,
-   "stars": 67,
+   "stars": 68,
    "description": "Sumi — UX/UI design intelligence for Claude Code: 43 skills, 168 references, 37 commands, an anti-slop engine, and an auditable citation trail. Start with /sumi:start.",
    "kind": "domain",
    "security_grade": "safe",
@@ -7089,6 +7089,16 @@
    "license": null
   },
   {
+   "repo_full_name": "Masriyan/Claude-Code-CyberSecurity-Skill",
+   "path": null,
+   "stars": 32,
+   "description": "39 Claude Code skills: 22 core skills (01–22) and 17 quality-review extensions (23–39). The standalone install covers 37 metadata-valid skills; the curated Claude Code and Codex plugin bundles 24 instruction-only skills (16–39).",
+   "kind": "domain",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "NOASSERTION"
+  },
+  {
    "repo_full_name": "fanchengchen1-collab/super-director",
    "path": null,
    "stars": 32,
@@ -7096,16 +7106,6 @@
    "kind": "domain",
    "security_grade": "safe",
    "language": "PowerShell",
-   "license": "NOASSERTION"
-  },
-  {
-   "repo_full_name": "Masriyan/Claude-Code-CyberSecurity-Skill",
-   "path": null,
-   "stars": 31,
-   "description": "39 Claude Code skills: 22 core skills (01–22) and 17 quality-review extensions (23–39). The standalone install covers 37 metadata-valid skills; the curated Claude Code and Codex plugin bundles 24 instruction-only skills (16–39).",
-   "kind": "domain",
-   "security_grade": "safe",
-   "language": "Python",
    "license": "NOASSERTION"
   },
   {
@@ -7181,7 +7181,7 @@
   {
    "repo_full_name": "remotion-dev/skills",
    "path": null,
-   "stars": 10370,
+   "stars": 10481,
    "description": "Agent Skills",
    "kind": "official",
    "security_grade": "safe",
@@ -7191,7 +7191,7 @@
   {
    "repo_full_name": "apify/agent-skills",
    "path": null,
-   "stars": 2557,
+   "stars": 2558,
    "description": "Collection of Apify agent skills",
    "kind": "official",
    "security_grade": "safe",
@@ -7201,7 +7201,7 @@
   {
    "repo_full_name": "gooseworks-ai/goose-skills",
    "path": null,
-   "stars": 1431,
+   "stars": 1433,
    "description": "Library of Growth & GTM skills + data APIs for Claude Code, Codex, Cursor to run ads, social, content, lead gen, seo and data scraping",
    "kind": "official",
    "security_grade": "safe",
@@ -7211,7 +7211,7 @@
   {
    "repo_full_name": "microsoft/power-platform-skills",
    "path": null,
-   "stars": 1267,
+   "stars": 1268,
    "description": "A plugin marketplace for GitHub Copilot and other AI agents that provides Power Platform development plugins, including reusable skills, agents, and commands for building and deploying solutions.",
    "kind": "official",
    "security_grade": "safe",
@@ -7231,7 +7231,7 @@
   {
    "repo_full_name": "sno-ai/agent-skills",
    "path": null,
-   "stars": 890,
+   "stars": 891,
    "description": "Agent skills for Claude Code, Codex, Antigravity, Grok, OpenCode and Hermes: review by another vendor's AI, a handover before a usage limit stops the work, less code, and \"done\" proven by a real run.",
    "kind": "official",
    "security_grade": "safe",
@@ -7251,7 +7251,7 @@
   {
    "repo_full_name": "dbt-labs/dbt-agent-skills",
    "path": null,
-   "stars": 798,
+   "stars": 800,
    "description": "A curated collection of Agent Skills for working with dbt, to help AI agents understand and execute dbt workflows more effectively.",
    "kind": "official",
    "security_grade": "safe",
@@ -7271,7 +7271,7 @@
   {
    "repo_full_name": "TheQtCompanyRnD/agent-skills",
    "path": null,
-   "stars": 612,
+   "stars": 613,
    "description": "Official Qt AI engineering skills for Claude Code, Codex, Copilot, Gemini,and other AI coding tools",
    "kind": "official",
    "security_grade": "safe",
@@ -7291,7 +7291,7 @@
   {
    "repo_full_name": "microsoft/win-dev-skills",
    "path": null,
-   "stars": 540,
+   "stars": 541,
    "description": "Agent plugins for building Windows apps with GitHub Copilot, Claude Code, OpenAI Codex, and more.",
    "kind": "official",
    "security_grade": "safe",
@@ -7311,7 +7311,7 @@
   {
    "repo_full_name": "proficientlyjobs/proficiently-claude-skills",
    "path": null,
-   "stars": 509,
+   "stars": 512,
    "description": "Claude Code skills for AI-powered job search, resume tailoring, and cover letter writing",
    "kind": "official",
    "security_grade": "safe",
@@ -7331,7 +7331,7 @@
   {
    "repo_full_name": "readwiseio/readwise-skills",
    "path": null,
-   "stars": 336,
+   "stars": 337,
    "description": "Agent skills for your Readwise and Reader data, powered by the Readwise MCP server/CLI.  Triage your inbox, quiz yourself on what you've read, build a personalized now-reading page, and more.",
    "kind": "official",
    "security_grade": "safe",
@@ -7341,7 +7341,7 @@
   {
    "repo_full_name": "meta-quest/agentic-tools",
    "path": null,
-   "stars": 319,
+   "stars": 322,
    "description": "Agent Skills for Meta VR, Meta Quest, Horizon OS VR Development",
    "kind": "official",
    "security_grade": "safe",
@@ -7401,7 +7401,7 @@
   {
    "repo_full_name": "CSS-Electronics/can-bus-reverse-engineering-skills",
    "path": null,
-   "stars": 273,
+   "stars": 274,
    "description": "Claude Code skills for reverse-engineering CAN bus signals into DBC files using the CANsub CAN bus interface",
    "kind": "official",
    "security_grade": "safe",
@@ -7419,6 +7419,16 @@
    "license": "Apache-2.0"
   },
   {
+   "repo_full_name": "Blotato-Inc/blotato-skills",
+   "path": null,
+   "stars": 243,
+   "description": "Free Blotato Claude skills — plugin marketplace. Install: /plugin marketplace add Blotato-Inc/blotato-skills",
+   "kind": "official",
+   "security_grade": "safe",
+   "language": "Shell",
+   "license": null
+  },
+  {
    "repo_full_name": "medusajs/medusa-agent-skills",
    "path": null,
    "stars": 239,
@@ -7429,19 +7439,9 @@
    "license": null
   },
   {
-   "repo_full_name": "Blotato-Inc/blotato-skills",
-   "path": null,
-   "stars": 238,
-   "description": "Free Blotato Claude skills — plugin marketplace. Install: /plugin marketplace add Blotato-Inc/blotato-skills",
-   "kind": "official",
-   "security_grade": "safe",
-   "language": "Shell",
-   "license": null
-  },
-  {
    "repo_full_name": "OpenZeppelin/openzeppelin-skills",
    "path": null,
-   "stars": 231,
+   "stars": 232,
    "description": "Agent skills for secure smart contract development with OpenZeppelin Contracts libraries",
    "kind": "official",
    "security_grade": "safe",
@@ -7451,7 +7451,7 @@
   {
    "repo_full_name": "resend/resend-skills",
    "path": null,
-   "stars": 228,
+   "stars": 229,
    "description": "Agent Skills for working with Resend to send and receive emails.",
    "kind": "official",
    "security_grade": "safe",
@@ -7501,7 +7501,7 @@
   {
    "repo_full_name": "cometchat/cometchat-skills",
    "path": null,
-   "stars": 194,
+   "stars": 196,
    "description": "Add CometChat chat & messaging and voice & video calls to any React, Next.js, React Native, Angular, Android, iOS, or Flutter project through your AI coding agent. Works with Claude Code, Cursor, Codex, VS Code Copilot, Windsurf, Cline, Kiro, and 50+ more agents.",
    "kind": "official",
    "security_grade": "safe",
@@ -7511,7 +7511,7 @@
   {
    "repo_full_name": "redis/agent-skills",
    "path": null,
-   "stars": 187,
+   "stars": 188,
    "description": "Redis' official collection of agent skills",
    "kind": "official",
    "security_grade": "safe",
@@ -7531,21 +7531,11 @@
   {
    "repo_full_name": "black-forest-labs/skills",
    "path": null,
-   "stars": 158,
+   "stars": 159,
    "description": "Official agent skills from Black Forest Labs for FLUX image and video generation — prompting guides and API integration patterns for Claude Code, Codex, and any agentskills.io-compatible agent.",
    "kind": "official",
    "security_grade": "safe",
    "language": "TypeScript",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "apollographql/skills",
-   "path": null,
-   "stars": 146,
-   "description": "Apollo GraphQL Agent Skills",
-   "kind": "official",
-   "security_grade": "safe",
-   "language": "Shell",
    "license": "MIT"
   },
   {
@@ -7557,6 +7547,16 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "Apache-2.0"
+  },
+  {
+   "repo_full_name": "apollographql/skills",
+   "path": null,
+   "stars": 145,
+   "description": "Apollo GraphQL Agent Skills",
+   "kind": "official",
+   "security_grade": "safe",
+   "language": "Shell",
+   "license": "MIT"
   },
   {
    "repo_full_name": "buildatscale-tv/claude-code-plugins",
@@ -7591,7 +7591,7 @@
   {
    "repo_full_name": "closedloop-ai/claude-plugins",
    "path": null,
-   "stars": 124,
+   "stars": 125,
    "description": "Open-source Claude Code plugins for multi-agent software delivery. Plan-first SDLC workflow, code review, LLM quality judges, and self-learning — grounded in your codebase.  Bootstrap, Plan, & Ship.   ",
    "kind": "official",
    "security_grade": "safe",
@@ -7629,6 +7629,26 @@
    "license": null
   },
   {
+   "repo_full_name": "LeadMagic/gtm-skills",
+   "path": null,
+   "stars": 108,
+   "description": "GTM agent skills for Claude Code, Codex, and GitHub Copilot: sales, marketing, SEO, RevOps, and customer research playbooks with templates.",
+   "kind": "official",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Servosity/msp-skills",
+   "path": null,
+   "stars": 108,
+   "description": "Free MCP servers + Claude Code Skills for MSP tools - PSA, RMM, backup, M365. Local-first: your data never leaves your network.",
+   "kind": "official",
+   "security_grade": "safe",
+   "language": "Go",
+   "license": "NOASSERTION"
+  },
+  {
    "repo_full_name": "parallel-web/parallel-agent-skills",
    "path": null,
    "stars": 108,
@@ -7659,26 +7679,6 @@
    "license": "Apache-2.0"
   },
   {
-   "repo_full_name": "LeadMagic/gtm-skills",
-   "path": null,
-   "stars": 107,
-   "description": "GTM agent skills for Claude Code, Codex, and GitHub Copilot: sales, marketing, SEO, RevOps, and customer research playbooks with templates.",
-   "kind": "official",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "Servosity/msp-skills",
-   "path": null,
-   "stars": 107,
-   "description": "Free MCP servers + Claude Code Skills for MSP tools - PSA, RMM, backup, M365. Local-first: your data never leaves your network.",
-   "kind": "official",
-   "security_grade": "safe",
-   "language": "Go",
-   "license": "NOASSERTION"
-  },
-  {
    "repo_full_name": "weaviate/agent-skills",
    "path": null,
    "stars": 107,
@@ -7701,7 +7701,7 @@
   {
    "repo_full_name": "mapbox/mapbox-agent-skills",
    "path": null,
-   "stars": 93,
+   "stars": 94,
    "description": null,
    "kind": "official",
    "security_grade": "safe",
@@ -7741,7 +7741,7 @@
   {
    "repo_full_name": "pulumi/agent-skills",
    "path": null,
-   "stars": 85,
+   "stars": 86,
    "description": "Official Pulumi Agent Skills for writing, migrating, and operating infrastructure with AI coding agents",
    "kind": "official",
    "security_grade": "safe",
@@ -7761,7 +7761,7 @@
   {
    "repo_full_name": "wandb/skills",
    "path": null,
-   "stars": 78,
+   "stars": 79,
    "description": "Official Agent Skills for Weights & Biases Models and Weave",
    "kind": "official",
    "security_grade": "safe",
@@ -7771,7 +7771,7 @@
   {
    "repo_full_name": "PixVerseAI/skills",
    "path": null,
-   "stars": 72,
+   "stars": 73,
    "description": "Agent skill library for PixVerse CLI — helps AI agents (Claude Code, Cursor, Codex, etc.) generate videos and images through structured, composable workflows.",
    "kind": "official",
    "security_grade": "safe",
@@ -7871,7 +7871,7 @@
   {
    "repo_full_name": "ComposioHQ/awesome-claude-skills",
    "path": null,
-   "stars": 82314,
+   "stars": 82403,
    "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
    "kind": "list",
    "security_grade": "safe",
@@ -7881,7 +7881,7 @@
   {
    "repo_full_name": "hesreallyhim/awesome-claude-code",
    "path": null,
-   "stars": 60871,
+   "stars": 60961,
    "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
    "kind": "list",
    "security_grade": "safe",
@@ -7891,7 +7891,7 @@
   {
    "repo_full_name": "travisvn/awesome-claude-skills",
    "path": null,
-   "stars": 16213,
+   "stars": 16217,
    "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code",
    "kind": "list",
    "security_grade": "safe",
